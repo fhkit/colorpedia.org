@@ -19,5 +19,8 @@ Start with the overview, then read the map section before you change any colors.
 # Web app
 * [App](/app/) - How `index.html` loads data and wires the map, grid, search and preview together
 
+# API
+* [API](/api/) - The GraphQL service that names any color with colorpedia's names, and how to run and deploy it
+
 # How-to
-* [How-to](/howto/) - Playbooks for adding colors and rebuilding and checking the site
+* [How-to](/howto/) - Playbooks for adding colors, rebuilding and checking the site, and running the API

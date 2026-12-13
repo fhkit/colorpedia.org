@@ -22,7 +22,10 @@ status: stable
   color word: `Blau` is on 42 colors, `Grün` 33, `Rosa` 21, `Rot` 19, `Gelb` 15, `Rosen` ("roses") 15,
   `Orange` 13, `Braun` 10, `Lila` 9, `Grau` 8. The app hides `Grün`/`Rot`/`Blau` except on the pure primaries
   (a runtime patch in `index.html`); the others still show. `check` reports these as warnings (243).
-  A proper fix needs a German speaker to give real names (or remove them), color by color.
+  The API leaves out `Grün`/`Rot`/`Blau` the same way, and reads a shared name such as `Gelb` as the most
+  likely of its colors ([rule](/api/service.md)).
+  A proper fix needs a German speaker to give real names (or remove them), color by color. Some single names
+  look wrong as well, such as `Entenbraun` ("duck brown") on Teal `#008080`, a blue-green.
 * **Truncated German names** such as `Pflaumen` ("plums") for Persian Plum are still there.
 * **Marketing names tagged as German**: `Stilles Wasser`, `Wanderlust`, `Sommerzeit`, `Zauber der Wüste`, … are
   paint-product names, not general German color names.

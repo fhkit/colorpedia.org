@@ -1,6 +1,14 @@
 # Log
 
 ## 2026-12-13
+* New: the colorpedia API in `api/`, a GraphQL service on the Rust layer of Aosabi 0.1.1 (from GitHub, pull
+  request netsnek/aosabi#1) that names any color: exact names, the nearest named colors by CIEDE2000, every
+  CSS color syntax including wide-gamut colors, filters by language, standard and family, search and paging.
+  `/graphql` is its only route. Its data is `api/src/colors.tsv`, which `tools/colorpedia.py build` writes and
+  `check` guards. CI: `.github/workflows/api.yml`. See [/api/service.md](/api/service.md) and
+  [/howto/run-and-deploy-api.md](/howto/run-and-deploy-api.md).
+* `check` now fails on an empty name or wiki markup in a name; citation markup that had leaked into Japanese
+  romaji (`Messhi<ref>…`) was removed.
 * Made the source public: the site files as served on colorpedia.org are in the GitHub repository.
 * Audit of missing names: every source was compared with its upstream page, and well-known standards were checked.
   New sources: CSS Color 4 named colors, X11 `rgb.txt`, the 267 ISCC-NBS centroids (Munsell, converted to sRGB),

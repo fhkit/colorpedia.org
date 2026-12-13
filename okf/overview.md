@@ -25,6 +25,8 @@ hex, both names go on the same entry.
 | `manifest.webmanifest`, `Icon.svg` | PWA manifest and icon (an emoji on a dark rounded square). |
 | `imprint.html` | Legal imprint (German "Impressum"). |
 | `robots.txt` | Allows all crawlers. |
+| `api/` | The **GraphQL API** that names any color (Aosabi, Rust layer), with the data compiled in from `api/src/colors.tsv`, which `tools/colorpedia.py build` writes. See [/api/service.md](/api/service.md). |
+| `.github/workflows/api.yml` | On changes to `api/` or the data: fmt, clippy, tests, the Aosabi build, the schema check and end-to-end checks of the built server. |
 | `.github/workflows/pages.yml` | On every push to `main`: runs `tools/colorpedia.py check`, then publishes the site files and `okf/` to GitHub Pages (https://fhkit.github.io/colorpedia.org/). |
 
 # The three views
