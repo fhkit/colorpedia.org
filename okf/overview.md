@@ -21,6 +21,7 @@ hex, both names go on the same entry.
 | `plates3d.js` | The **3D view**: the same saturation plates stacked in 3D (Canvas 2D, no dependencies). `window.createPlates3D(container, {plates, nameOf, onHover, onPick, onFocusChange})` returns `{setSelected, setFilter, focusPlate, resize, destroy}`. |
 | `tools/colorpedia.py` | Maintenance tool: imports name sources, **generates the SVG map** into `index.html`, validates everything. See [/howto/build-and-check.md](/howto/build-and-check.md). |
 | `data/sources/*.json` | Name lists the tool imports (with provenance). See [/data/sources.md](/data/sources.md). |
+| `tools/munsell_srgb.py` | Converts Munsell notations to sRGB (used for the ISCC-NBS colors, which are not defined in RGB) and re-checks the stored hex values. Needs `colour-science`. |
 | `manifest.webmanifest`, `Icon.svg` | PWA manifest and icon (an emoji on a dark rounded square). |
 | `imprint.html` | Legal imprint (German "Impressum"). |
 | `robots.txt` | Allows all crawlers. |

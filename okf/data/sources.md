@@ -138,6 +138,13 @@ scanned table (each OCR doubt checked against the page image). Then, with colour
 5. Round to 8-bit hex. Three near-blacks (Reddish, Olive and Greenish Black) round to the same `#1a1a1a`;
    all three names sit on it.
 
+To reproduce or re-check every hex from its notation (needs `pip install colour-science==0.4.7 numpy scipy`;
+the main tool stays standard-library only):
+```
+python3 tools/munsell_srgb.py data/sources/en_iscc_nbs_centroids.json          # 0 difference(s)
+python3 tools/munsell_srgb.py --write data/sources/en_iscc_nbs_centroids.json  # after changing a notation
+```
+
 Cross-checks: the notations agree with the centroid table of the R package munsellinterpol; the pipeline
 reproduces exactly the hex values ja.wikipedia gives for the JIS Z 8102 neutrals (N 1 … N 9.5); against
 Jaffer and Foster's older sRGB table of the same centroids the median CIEDE2000 difference is 1.7 (90 % below 6.2).
