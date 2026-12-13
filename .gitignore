@@ -1,0 +1,15 @@
+# Python bytecode written when tools/colorpedia.py runs
+__pycache__/
+*.pyc
+
+# Build output of the aosabi API service (cargo aosabi build)
+/api/target/
+
+# Local site assembly (see .github/workflows/pages.yml)
+/_site/
+
+# Editors and OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
