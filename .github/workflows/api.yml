@@ -1,0 +1,73 @@
+name: API
+
+# Checks, builds and tests the GraphQL API in api/ (Aosabi, Rust layer) on every change to it or to
+# the color data it compiles in. The server binary of each run is kept as an artifact.
+on:
+  push:
+    branches: [main]
+    paths: [api/**, colors.json, data/**, tools/colorpedia.py, .github/workflows/api.yml]
+  pull_request:
+    paths: [api/**, colors.json, data/**, tools/colorpedia.py, .github/workflows/api.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  # Aosabi 0.1.1, the head of netsnek/aosabi#1 (branch release-0.1.1). Keep it in step with the
+  # rev in api/Cargo.toml.
+  AOSABI_REV: 55cc1f4c0740abf1273b5dd6ba6585d287d3040d
+  CARGO_TERM_COLOR: always
+
+jobs:
+  api:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: api
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: api/src/colors.tsv is in step with colors.json
+        working-directory: .
+        run: python3 tools/colorpedia.py check
+      # api/rust-toolchain.toml pins Rust 1.95.0, the toolchain Aosabi 0.1.1 builds with.
+      - name: Install the pinned toolchain
+        run: rustup toolchain install 1.95.0 --profile minimal --component rustfmt,clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: api
+          cache-bin: "false"
+      - name: Cache the Aosabi CLI
+        id: aosabi-cli
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/bin/aosabi
+            ~/.cargo/bin/cargo-aosabi
+          key: aosabi-cli-${{ runner.os }}-${{ env.AOSABI_REV }}
+      - name: Install the Aosabi CLI
+        if: steps.aosabi-cli.outputs.cache-hit != 'true'
+        run: cargo install --locked --git https://github.com/netsnek/aosabi --rev "$AOSABI_REV" aosabi-cli
+      - run: cargo fmt --check
+      - run: cargo clippy --locked --all-targets -- -D warnings
+      - run: cargo test --locked
+      - name: Build the server
+        run: cargo aosabi build --release --locked
+      - name: schema.graphql is committed as built
+        run: git diff --exit-code -- schema.graphql
+      - name: End-to-end checks against the built server
+        run: |
+          PORT=3000 ./target/aosabi/dist/colorpedia-api-server > server.log 2>&1 &
+          for _ in $(seq 1 50); do
+            curl -sf -o /dev/null 'http://localhost:3000/graphql?query=%7Bstats%7Bcolors%7D%7D' && break
+            sleep 0.2
+          done
+          python3 tests/e2e.py http://localhost:3000 || { cat server.log; exit 1; }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: colorpedia-api-server-linux-x86_64
+          path: api/target/aosabi/dist/colorpedia-api-server
+          retention-days: 14

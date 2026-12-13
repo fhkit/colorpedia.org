@@ -1,0 +1,25 @@
+# Before production, read Documentation/guides/hardening.md of the Aosabi repository.
+# The colorpedia API: names for any color, a GraphQL service on the Rust layer of Aosabi.
+# The data is compiled in from src/colors.tsv, which tools/colorpedia.py build writes.
+
+[package]
+name = "colorpedia-api"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-2.0-only"
+publish = false
+
+# A service is a cargo workspace of its own.
+[workspace]
+
+# Aosabi is not on crates.io yet, so the facade comes from GitHub: the head of the pull request
+# netsnek/aosabi#1, branch release-0.1.1. Cargo.lock pins the same commit, and the aosabi command
+# line checks the lock on every build.
+[dependencies]
+aosabi = { git = "https://github.com/netsnek/aosabi", rev = "55cc1f4c0740abf1273b5dd6ba6585d287d3040d" }
+
+# The cards that serve sockets link the engine of the facade with these features. Naming them
+# for a Unix target alone keeps a Worker build free of the engine, and makes Cargo.lock pin the
+# registry packages of the engine, which every build is checked against.
+[target.'cfg(unix)'.dependencies]
+aosabi = { git = "https://github.com/netsnek/aosabi", rev = "55cc1f4c0740abf1273b5dd6ba6585d287d3040d", features = ["serve", "unix-socket", "deflate", "linux"] }

@@ -1,0 +1,394 @@
+type Query {
+  """
+  Names a color: the name colorpedia has for exactly this color, or else the name of the
+nearest named color, with how far it is and the next nearest colors.
+@param color The color: a hex value such as `#ff8493` or `ff8493`, a CSS color such as `rgb(255 132 147)`, `hsl(353 100% 76%)`, `lab(70 50 15)`, `oklch(0.75 0.15 10)` or `color(display-p3 1 0.5 0.6)`, a CSS keyword such as `rebeccapurple`, or a name colorpedia has, such as `Teerschwarz`, `RAL 9005` or `紅梅色`.
+@param language Name the color in this language: only colors with a name in it count.
+@param standard Only colors of this standard count, such as CSS keywords or RAL colors.
+@param alternatives How many further near colors to list, 0 to 50; 5 when left out.
+  """
+  name(color: String!, language: Language, standard: Standard, alternatives: Int): Naming!
+  """
+  The named colors nearest to a color, nearest first.
+@param color The color, in any syntax `name` reads.
+@param limit How many colors to list, 1 to 100; 10 when left out.
+@param language Only colors with a name in this language.
+@param standard Only colors of this standard.
+@param family Only colors of this family.
+  """
+  nearest(color: String!, limit: Int, language: Language, standard: Standard, family: Family): [Match!]!
+  """
+  The named color with exactly this value, or null where colorpedia has no name for it.
+@param hex The color as `#rrggbb` or `rrggbb` (3, 4 and 8 digits work as well).
+  """
+  color(hex: String!): Color
+  """
+  Colors with a name, romaji, code or CSS keyword that contains the text. Case, accents,
+spaces, hyphens and the spelling grey or gray do not matter. Exact names come first, then
+names that start with the text, then the rest.
+@param text The text to look for, such as `coral`, `weiss`, `ral 60` or `ISCC-NBS`.
+@param language Only names in this language.
+@param limit How many colors to list, 1 to 100; 20 when left out.
+  """
+  search(text: String!, language: Language, limit: Int): [Color!]!
+  """
+  Lists the colors, lightest first, one page at a time.
+@param family Only colors of this family.
+@param plate Only colors of this saturation plate.
+@param language Only colors with a name in this language.
+@param standard Only colors of this standard.
+@param offset How many matching colors to skip; 0 when left out.
+@param limit How many colors to list, 1 to 500; 50 when left out.
+  """
+  colors(family: Family, plate: Plate, language: Language, standard: Standard, offset: Int, limit: Int): ColorPage!
+  """
+  How many colors and names colorpedia has.
+  """
+  stats: Stats!
+}
+
+"""
+The answer to "what is this color called?".
+"""
+type Naming {
+  """
+  The color asked about, as `#rrggbb`. A color outside sRGB is gamut-mapped into it as CSS
+Color 4 maps colors; `distance` and the names are measured from the color itself.
+  """
+  hex: String!
+  """
+  Whether the color asked about lies inside sRGB.
+  """
+  inGamut: Boolean!
+  """
+  Whether colorpedia names exactly this color (in the language asked for).
+  """
+  exact: Boolean!
+  """
+  The name: of the color itself where `exact` is true, else of the nearest named color.
+  """
+  name: String!
+  """
+  The language of `name`.
+  """
+  language: Language!
+  """
+  The code of the named color in the standard asked for, such as `RAL 9005`, or null.
+  """
+  code: String
+  """
+  The CIEDE2000 difference between the color asked about and the named color.
+  """
+  distance: Float!
+  """
+  The named color: the color itself where `exact` is true, else the nearest one.
+  """
+  color: Color!
+  """
+  Further named colors near the color asked about, nearest first.
+  """
+  alternatives: [Match!]!
+}
+
+"""
+A named color of colorpedia: one sRGB value with all its names.
+"""
+type Color {
+  """
+  The color as `#rrggbb`, the key of colorpedia.
+  """
+  hex: String!
+  """
+  The main name: the English name that is a CSS keyword of the color, else the first English
+name, else the first German, Japanese or brand name.
+  """
+  name: String!
+  """
+  All names, by language.
+  """
+  names: Names!
+  """
+  The family the sidebar of colorpedia.org lists the color under.
+  """
+  family: Family!
+  """
+  The saturation plate of the map the color sits on.
+  """
+  plate: Plate!
+  """
+  Catalogue codes: RAL numbers, ISCC-NBS block numbers and Pantone numbers.
+  """
+  codes: [String!]!
+  """
+  The CSS color keywords of exactly this color.
+  """
+  css: [String!]!
+  """
+  The color in sRGB.
+  """
+  rgb: Rgb!
+  """
+  The color in HSL.
+  """
+  hsl: Hsl!
+  """
+  The color in CIELAB.
+  """
+  lab: Lab!
+  """
+  The color in OKLCH.
+  """
+  oklch: Oklch!
+}
+
+"""
+The names of a color in every language, as colorpedia.org shows them.
+"""
+type Names {
+  """
+  English names.
+  """
+  en: [String!]!
+  """
+  German names.
+  """
+  de: [String!]!
+  """
+  Japanese names, in kanji or kana.
+  """
+  ja: [String!]!
+  """
+  The Hepburn romanization of each Japanese name, in the same order.
+  """
+  jaRomaji: [String!]!
+  """
+  Brand names.
+  """
+  brand: [String!]!
+}
+
+"""
+A color in sRGB, each channel 0 to 255.
+"""
+type Rgb {
+  """
+  Red.
+  """
+  r: Int!
+  """
+  Green.
+  """
+  g: Int!
+  """
+  Blue.
+  """
+  b: Int!
+}
+
+"""
+A color in HSL.
+"""
+type Hsl {
+  """
+  Hue in degrees, 0 to 360.
+  """
+  h: Float!
+  """
+  Saturation in percent.
+  """
+  s: Float!
+  """
+  Lightness in percent.
+  """
+  l: Float!
+}
+
+"""
+A color in CIELAB, with the D65 white.
+"""
+type Lab {
+  """
+  Lightness, 0 to 100.
+  """
+  l: Float!
+  """
+  Green (negative) to red (positive).
+  """
+  a: Float!
+  """
+  Blue (negative) to yellow (positive).
+  """
+  b: Float!
+}
+
+"""
+A color in OKLCH.
+"""
+type Oklch {
+  """
+  Lightness, 0 to 1.
+  """
+  l: Float!
+  """
+  Chroma, 0 to about 0.37 in sRGB.
+  """
+  c: Float!
+  """
+  Hue in degrees, 0 to 360.
+  """
+  h: Float!
+}
+
+type Match {
+  """
+  The name of the color in the language asked for, else its main name.
+  """
+  name: String!
+  """
+  The named color.
+  """
+  color: Color!
+  """
+  The CIEDE2000 difference to the color asked about. 0 is the same color, below 1 the
+difference is invisible, and about 2.3 is just noticeable.
+  """
+  distance: Float!
+}
+
+"""
+One page of colors.
+"""
+type ColorPage {
+  """
+  How many colors match the filters.
+  """
+  total: Int!
+  """
+  The colors of this page, lightest first.
+  """
+  items: [Color!]!
+}
+
+"""
+The size of the data.
+"""
+type Stats {
+  """
+  Named colors, one per sRGB value.
+  """
+  colors: Int!
+  """
+  Names in all languages together.
+  """
+  names: Int!
+  """
+  Colors with an English name.
+  """
+  english: Int!
+  """
+  Colors with a German name.
+  """
+  german: Int!
+  """
+  Colors with a Japanese name.
+  """
+  japanese: Int!
+  """
+  Colors with a brand name.
+  """
+  brand: Int!
+  """
+  Colors per family.
+  """
+  families: [FamilyCount!]!
+}
+
+type FamilyCount {
+  """
+  The family.
+  """
+  family: Family!
+  """
+  Its number of colors.
+  """
+  colors: Int!
+}
+
+scalar String
+
+scalar ID
+
+scalar Int
+
+scalar Float
+
+scalar Boolean
+
+scalar Number
+
+scalar Any
+
+scalar Void
+
+scalar JSONObject
+
+scalar File
+
+scalar Date
+
+scalar JSON
+
+"""
+A language of the names.
+"""
+enum Language {
+  EN
+  DE
+  JA
+  BRAND
+}
+
+"""
+A color-name standard whose colors colorpedia marks with a code or a keyword.
+"""
+enum Standard {
+  CSS
+  ISCC_NBS
+  RAL
+  PANTONE
+}
+
+"""
+A family of colors, as the sidebar of colorpedia.org groups them.
+"""
+enum Family {
+  NEUTRALS
+  REDS
+  ORANGES
+  YELLOWS
+  GREENS
+  BLUES
+  PURPLES
+  PINKS
+  BROWNS
+}
+
+"""
+The saturation plate of the color map of colorpedia.org a color sits on.
+"""
+enum Plate {
+  VIVID
+  STRONG
+  SOFT
+  MUTED
+}
+
+
+directive @inContext(
+  """The locale for this operation, e.g. `en` or `de-AT`."""
+  locale: String
+  """Per-operation context, as JSON (an app-typed `OperationContext` bag). Carried as a
+  variable so it folds into the client cache key. INERT until the server acts on it — e.g.
+  `useDatabase({operationContext})` honouring an acting tenant; a bare value grants nothing."""
+  context: String
+) on QUERY | MUTATION | SUBSCRIPTION
