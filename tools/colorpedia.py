@@ -457,6 +457,10 @@ def map_panes(page):
     return panes
 
 
+# Leftovers of wiki text that must never reach a name.
+WIKI_MARKUP = ("<ref", "</ref", "{{", "}}", "[[", "]]")
+
+
 def cmd_check():
     errors, warnings = [], []
     data = load_colors()
@@ -473,6 +477,10 @@ def cmd_check():
             errors.append(f"{c['hex']}: has no name")
         if len(c.get("names_ja", [])) != len(c.get("names_ja_romaji", [])):
             errors.append(f"{c['hex']}: names_ja / names_ja_romaji length mismatch")
+        for f in NAME_FIELDS + ["names_ja_romaji", "codes"]:
+            for n in c.get(f, []):
+                if not str(n).strip() or any(m in str(n) for m in WIKI_MARKUP):
+                    errors.append(f"{c['hex']}: {f} has an empty name or wiki markup: {n[:60]!r}")
         if c.get("plate") != plate_of(c["hex"]):
             errors.append(f"{c['hex']}: plate {c.get('plate')} != rule {plate_of(c['hex'])}")
     for f in ("names_en", "names_de", "names_ja"):
