@@ -1,0 +1,749 @@
+{
+ "source": "https://www.w3.org/TR/css-color-4/#named-colors",
+ "license": "Color keywords and values are facts from a W3C Recommendation (W3C Document License)",
+ "retrieved": "2026-12-13",
+ "lang": "en",
+ "note": "All 148 CSS named-color keywords (including the grey/gray aliases). name is the keyword in CamelCase as in X11 rgb.txt; keyword is the CSS keyword itself. When the same name already denotes a different color in colorpedia (for example Wikipedia's Sienna #882d17), the CSS color is added as '<Name> (web)', the convention the Wikipedia list uses, unless the CSS color already has such a qualified name (Gray (web), Azure (X11/web color), ...); the import then skips the plain name because names stay unique.",
+ "colors": [
+  {
+   "hex": "#f0f8ff",
+   "name": "AliceBlue",
+   "keyword": "aliceblue"
+  },
+  {
+   "hex": "#faebd7",
+   "name": "AntiqueWhite",
+   "keyword": "antiquewhite"
+  },
+  {
+   "hex": "#00ffff",
+   "name": "Aqua",
+   "keyword": "aqua"
+  },
+  {
+   "hex": "#7fffd4",
+   "name": "Aquamarine",
+   "keyword": "aquamarine"
+  },
+  {
+   "hex": "#f0ffff",
+   "name": "Azure",
+   "keyword": "azure"
+  },
+  {
+   "hex": "#f5f5dc",
+   "name": "Beige",
+   "keyword": "beige"
+  },
+  {
+   "hex": "#ffe4c4",
+   "name": "Bisque",
+   "keyword": "bisque"
+  },
+  {
+   "hex": "#000000",
+   "name": "Black",
+   "keyword": "black"
+  },
+  {
+   "hex": "#ffebcd",
+   "name": "BlanchedAlmond",
+   "keyword": "blanchedalmond"
+  },
+  {
+   "hex": "#0000ff",
+   "name": "Blue",
+   "keyword": "blue"
+  },
+  {
+   "hex": "#8a2be2",
+   "name": "BlueViolet",
+   "keyword": "blueviolet"
+  },
+  {
+   "hex": "#a52a2a",
+   "name": "Brown",
+   "keyword": "brown"
+  },
+  {
+   "hex": "#deb887",
+   "name": "Burlywood",
+   "keyword": "burlywood"
+  },
+  {
+   "hex": "#5f9ea0",
+   "name": "CadetBlue",
+   "keyword": "cadetblue"
+  },
+  {
+   "hex": "#7fff00",
+   "name": "Chartreuse",
+   "keyword": "chartreuse"
+  },
+  {
+   "hex": "#d2691e",
+   "name": "Chocolate",
+   "keyword": "chocolate"
+  },
+  {
+   "hex": "#ff7f50",
+   "name": "Coral",
+   "keyword": "coral"
+  },
+  {
+   "hex": "#6495ed",
+   "name": "CornflowerBlue",
+   "keyword": "cornflowerblue"
+  },
+  {
+   "hex": "#fff8dc",
+   "name": "Cornsilk",
+   "keyword": "cornsilk"
+  },
+  {
+   "hex": "#dc143c",
+   "name": "Crimson",
+   "keyword": "crimson"
+  },
+  {
+   "hex": "#00ffff",
+   "name": "Cyan",
+   "keyword": "cyan"
+  },
+  {
+   "hex": "#00008b",
+   "name": "DarkBlue",
+   "keyword": "darkblue"
+  },
+  {
+   "hex": "#008b8b",
+   "name": "DarkCyan",
+   "keyword": "darkcyan"
+  },
+  {
+   "hex": "#b8860b",
+   "name": "DarkGoldenrod",
+   "keyword": "darkgoldenrod"
+  },
+  {
+   "hex": "#a9a9a9",
+   "name": "DarkGray",
+   "keyword": "darkgray"
+  },
+  {
+   "hex": "#006400",
+   "name": "DarkGreen",
+   "keyword": "darkgreen"
+  },
+  {
+   "hex": "#a9a9a9",
+   "name": "DarkGrey",
+   "keyword": "darkgrey"
+  },
+  {
+   "hex": "#bdb76b",
+   "name": "DarkKhaki",
+   "keyword": "darkkhaki"
+  },
+  {
+   "hex": "#8b008b",
+   "name": "DarkMagenta",
+   "keyword": "darkmagenta"
+  },
+  {
+   "hex": "#556b2f",
+   "name": "DarkOliveGreen",
+   "keyword": "darkolivegreen"
+  },
+  {
+   "hex": "#ff8c00",
+   "name": "DarkOrange",
+   "keyword": "darkorange"
+  },
+  {
+   "hex": "#9932cc",
+   "name": "DarkOrchid",
+   "keyword": "darkorchid"
+  },
+  {
+   "hex": "#8b0000",
+   "name": "DarkRed",
+   "keyword": "darkred"
+  },
+  {
+   "hex": "#e9967a",
+   "name": "DarkSalmon",
+   "keyword": "darksalmon"
+  },
+  {
+   "hex": "#8fbc8f",
+   "name": "DarkSeaGreen",
+   "keyword": "darkseagreen"
+  },
+  {
+   "hex": "#483d8b",
+   "name": "DarkSlateBlue",
+   "keyword": "darkslateblue"
+  },
+  {
+   "hex": "#2f4f4f",
+   "name": "DarkSlateGray",
+   "keyword": "darkslategray"
+  },
+  {
+   "hex": "#2f4f4f",
+   "name": "DarkSlateGrey",
+   "keyword": "darkslategrey"
+  },
+  {
+   "hex": "#00ced1",
+   "name": "DarkTurquoise",
+   "keyword": "darkturquoise"
+  },
+  {
+   "hex": "#9400d3",
+   "name": "DarkViolet",
+   "keyword": "darkviolet"
+  },
+  {
+   "hex": "#ff1493",
+   "name": "DeepPink",
+   "keyword": "deeppink"
+  },
+  {
+   "hex": "#00bfff",
+   "name": "DeepSkyBlue",
+   "keyword": "deepskyblue"
+  },
+  {
+   "hex": "#696969",
+   "name": "DimGray",
+   "keyword": "dimgray"
+  },
+  {
+   "hex": "#696969",
+   "name": "DimGrey",
+   "keyword": "dimgrey"
+  },
+  {
+   "hex": "#1e90ff",
+   "name": "DodgerBlue",
+   "keyword": "dodgerblue"
+  },
+  {
+   "hex": "#b22222",
+   "name": "Firebrick",
+   "keyword": "firebrick"
+  },
+  {
+   "hex": "#fffaf0",
+   "name": "FloralWhite",
+   "keyword": "floralwhite"
+  },
+  {
+   "hex": "#228b22",
+   "name": "ForestGreen",
+   "keyword": "forestgreen"
+  },
+  {
+   "hex": "#ff00ff",
+   "name": "Fuchsia",
+   "keyword": "fuchsia"
+  },
+  {
+   "hex": "#dcdcdc",
+   "name": "Gainsboro",
+   "keyword": "gainsboro"
+  },
+  {
+   "hex": "#f8f8ff",
+   "name": "GhostWhite",
+   "keyword": "ghostwhite"
+  },
+  {
+   "hex": "#ffd700",
+   "name": "Gold",
+   "keyword": "gold"
+  },
+  {
+   "hex": "#daa520",
+   "name": "Goldenrod",
+   "keyword": "goldenrod"
+  },
+  {
+   "hex": "#808080",
+   "name": "Gray",
+   "keyword": "gray"
+  },
+  {
+   "hex": "#008000",
+   "name": "Green",
+   "keyword": "green"
+  },
+  {
+   "hex": "#adff2f",
+   "name": "GreenYellow",
+   "keyword": "greenyellow"
+  },
+  {
+   "hex": "#808080",
+   "name": "Grey",
+   "keyword": "grey"
+  },
+  {
+   "hex": "#f0fff0",
+   "name": "Honeydew",
+   "keyword": "honeydew"
+  },
+  {
+   "hex": "#ff69b4",
+   "name": "HotPink",
+   "keyword": "hotpink"
+  },
+  {
+   "hex": "#cd5c5c",
+   "name": "IndianRed",
+   "keyword": "indianred"
+  },
+  {
+   "hex": "#4b0082",
+   "name": "Indigo",
+   "keyword": "indigo"
+  },
+  {
+   "hex": "#fffff0",
+   "name": "Ivory",
+   "keyword": "ivory"
+  },
+  {
+   "hex": "#f0e68c",
+   "name": "Khaki",
+   "keyword": "khaki"
+  },
+  {
+   "hex": "#e6e6fa",
+   "name": "Lavender",
+   "keyword": "lavender"
+  },
+  {
+   "hex": "#fff0f5",
+   "name": "LavenderBlush",
+   "keyword": "lavenderblush"
+  },
+  {
+   "hex": "#7cfc00",
+   "name": "LawnGreen",
+   "keyword": "lawngreen"
+  },
+  {
+   "hex": "#fffacd",
+   "name": "LemonChiffon",
+   "keyword": "lemonchiffon"
+  },
+  {
+   "hex": "#add8e6",
+   "name": "LightBlue",
+   "keyword": "lightblue"
+  },
+  {
+   "hex": "#f08080",
+   "name": "LightCoral",
+   "keyword": "lightcoral"
+  },
+  {
+   "hex": "#e0ffff",
+   "name": "LightCyan",
+   "keyword": "lightcyan"
+  },
+  {
+   "hex": "#fafad2",
+   "name": "LightGoldenrodYellow",
+   "keyword": "lightgoldenrodyellow"
+  },
+  {
+   "hex": "#d3d3d3",
+   "name": "LightGray",
+   "keyword": "lightgray"
+  },
+  {
+   "hex": "#90ee90",
+   "name": "LightGreen",
+   "keyword": "lightgreen"
+  },
+  {
+   "hex": "#d3d3d3",
+   "name": "LightGrey",
+   "keyword": "lightgrey"
+  },
+  {
+   "hex": "#ffb6c1",
+   "name": "LightPink",
+   "keyword": "lightpink"
+  },
+  {
+   "hex": "#ffa07a",
+   "name": "LightSalmon",
+   "keyword": "lightsalmon"
+  },
+  {
+   "hex": "#20b2aa",
+   "name": "LightSeaGreen",
+   "keyword": "lightseagreen"
+  },
+  {
+   "hex": "#87cefa",
+   "name": "LightSkyBlue",
+   "keyword": "lightskyblue"
+  },
+  {
+   "hex": "#778899",
+   "name": "LightSlateGray",
+   "keyword": "lightslategray"
+  },
+  {
+   "hex": "#778899",
+   "name": "LightSlateGrey",
+   "keyword": "lightslategrey"
+  },
+  {
+   "hex": "#b0c4de",
+   "name": "LightSteelBlue",
+   "keyword": "lightsteelblue"
+  },
+  {
+   "hex": "#ffffe0",
+   "name": "LightYellow (web)",
+   "keyword": "lightyellow"
+  },
+  {
+   "hex": "#00ff00",
+   "name": "Lime",
+   "keyword": "lime"
+  },
+  {
+   "hex": "#32cd32",
+   "name": "LimeGreen",
+   "keyword": "limegreen"
+  },
+  {
+   "hex": "#faf0e6",
+   "name": "Linen",
+   "keyword": "linen"
+  },
+  {
+   "hex": "#ff00ff",
+   "name": "Magenta",
+   "keyword": "magenta"
+  },
+  {
+   "hex": "#800000",
+   "name": "Maroon",
+   "keyword": "maroon"
+  },
+  {
+   "hex": "#66cdaa",
+   "name": "MediumAquamarine (web)",
+   "keyword": "mediumaquamarine"
+  },
+  {
+   "hex": "#0000cd",
+   "name": "MediumBlue",
+   "keyword": "mediumblue"
+  },
+  {
+   "hex": "#ba55d3",
+   "name": "MediumOrchid",
+   "keyword": "mediumorchid"
+  },
+  {
+   "hex": "#9370db",
+   "name": "MediumPurple",
+   "keyword": "mediumpurple"
+  },
+  {
+   "hex": "#3cb371",
+   "name": "MediumSeaGreen",
+   "keyword": "mediumseagreen"
+  },
+  {
+   "hex": "#7b68ee",
+   "name": "MediumSlateBlue",
+   "keyword": "mediumslateblue"
+  },
+  {
+   "hex": "#00fa9a",
+   "name": "MediumSpringGreen",
+   "keyword": "mediumspringgreen"
+  },
+  {
+   "hex": "#48d1cc",
+   "name": "MediumTurquoise",
+   "keyword": "mediumturquoise"
+  },
+  {
+   "hex": "#c71585",
+   "name": "MediumVioletRed",
+   "keyword": "mediumvioletred"
+  },
+  {
+   "hex": "#191970",
+   "name": "MidnightBlue",
+   "keyword": "midnightblue"
+  },
+  {
+   "hex": "#f5fffa",
+   "name": "MintCream",
+   "keyword": "mintcream"
+  },
+  {
+   "hex": "#ffe4e1",
+   "name": "MistyRose",
+   "keyword": "mistyrose"
+  },
+  {
+   "hex": "#ffe4b5",
+   "name": "Moccasin (web)",
+   "keyword": "moccasin"
+  },
+  {
+   "hex": "#ffdead",
+   "name": "NavajoWhite",
+   "keyword": "navajowhite"
+  },
+  {
+   "hex": "#000080",
+   "name": "Navy",
+   "keyword": "navy"
+  },
+  {
+   "hex": "#fdf5e6",
+   "name": "OldLace",
+   "keyword": "oldlace"
+  },
+  {
+   "hex": "#808000",
+   "name": "Olive",
+   "keyword": "olive"
+  },
+  {
+   "hex": "#6b8e23",
+   "name": "OliveDrab",
+   "keyword": "olivedrab"
+  },
+  {
+   "hex": "#ffa500",
+   "name": "Orange",
+   "keyword": "orange"
+  },
+  {
+   "hex": "#ff4500",
+   "name": "OrangeRed",
+   "keyword": "orangered"
+  },
+  {
+   "hex": "#da70d6",
+   "name": "Orchid",
+   "keyword": "orchid"
+  },
+  {
+   "hex": "#eee8aa",
+   "name": "PaleGoldenrod",
+   "keyword": "palegoldenrod"
+  },
+  {
+   "hex": "#98fb98",
+   "name": "PaleGreen",
+   "keyword": "palegreen"
+  },
+  {
+   "hex": "#afeeee",
+   "name": "PaleTurquoise (web)",
+   "keyword": "paleturquoise"
+  },
+  {
+   "hex": "#db7093",
+   "name": "PaleVioletRed",
+   "keyword": "palevioletred"
+  },
+  {
+   "hex": "#ffefd5",
+   "name": "PapayaWhip",
+   "keyword": "papayawhip"
+  },
+  {
+   "hex": "#ffdab9",
+   "name": "PeachPuff",
+   "keyword": "peachpuff"
+  },
+  {
+   "hex": "#cd853f",
+   "name": "Peru",
+   "keyword": "peru"
+  },
+  {
+   "hex": "#ffc0cb",
+   "name": "Pink",
+   "keyword": "pink"
+  },
+  {
+   "hex": "#dda0dd",
+   "name": "Plum",
+   "keyword": "plum"
+  },
+  {
+   "hex": "#b0e0e6",
+   "name": "PowderBlue",
+   "keyword": "powderblue"
+  },
+  {
+   "hex": "#800080",
+   "name": "Purple",
+   "keyword": "purple"
+  },
+  {
+   "hex": "#663399",
+   "name": "RebeccaPurple",
+   "keyword": "rebeccapurple"
+  },
+  {
+   "hex": "#ff0000",
+   "name": "Red",
+   "keyword": "red"
+  },
+  {
+   "hex": "#bc8f8f",
+   "name": "RosyBrown",
+   "keyword": "rosybrown"
+  },
+  {
+   "hex": "#4169e1",
+   "name": "RoyalBlue",
+   "keyword": "royalblue"
+  },
+  {
+   "hex": "#8b4513",
+   "name": "SaddleBrown",
+   "keyword": "saddlebrown"
+  },
+  {
+   "hex": "#fa8072",
+   "name": "Salmon (web)",
+   "keyword": "salmon"
+  },
+  {
+   "hex": "#f4a460",
+   "name": "SandyBrown",
+   "keyword": "sandybrown"
+  },
+  {
+   "hex": "#2e8b57",
+   "name": "SeaGreen",
+   "keyword": "seagreen"
+  },
+  {
+   "hex": "#fff5ee",
+   "name": "Seashell",
+   "keyword": "seashell"
+  },
+  {
+   "hex": "#a0522d",
+   "name": "Sienna (web)",
+   "keyword": "sienna"
+  },
+  {
+   "hex": "#c0c0c0",
+   "name": "Silver",
+   "keyword": "silver"
+  },
+  {
+   "hex": "#87ceeb",
+   "name": "SkyBlue",
+   "keyword": "skyblue"
+  },
+  {
+   "hex": "#6a5acd",
+   "name": "SlateBlue",
+   "keyword": "slateblue"
+  },
+  {
+   "hex": "#708090",
+   "name": "SlateGray",
+   "keyword": "slategray"
+  },
+  {
+   "hex": "#708090",
+   "name": "SlateGrey",
+   "keyword": "slategrey"
+  },
+  {
+   "hex": "#fffafa",
+   "name": "Snow",
+   "keyword": "snow"
+  },
+  {
+   "hex": "#00ff7f",
+   "name": "SpringGreen",
+   "keyword": "springgreen"
+  },
+  {
+   "hex": "#4682b4",
+   "name": "SteelBlue",
+   "keyword": "steelblue"
+  },
+  {
+   "hex": "#d2b48c",
+   "name": "Tan",
+   "keyword": "tan"
+  },
+  {
+   "hex": "#008080",
+   "name": "Teal",
+   "keyword": "teal"
+  },
+  {
+   "hex": "#d8bfd8",
+   "name": "Thistle",
+   "keyword": "thistle"
+  },
+  {
+   "hex": "#ff6347",
+   "name": "Tomato",
+   "keyword": "tomato"
+  },
+  {
+   "hex": "#40e0d0",
+   "name": "Turquoise (web)",
+   "keyword": "turquoise"
+  },
+  {
+   "hex": "#ee82ee",
+   "name": "Violet",
+   "keyword": "violet"
+  },
+  {
+   "hex": "#f5deb3",
+   "name": "Wheat",
+   "keyword": "wheat"
+  },
+  {
+   "hex": "#ffffff",
+   "name": "White",
+   "keyword": "white"
+  },
+  {
+   "hex": "#f5f5f5",
+   "name": "WhiteSmoke",
+   "keyword": "whitesmoke"
+  },
+  {
+   "hex": "#ffff00",
+   "name": "Yellow",
+   "keyword": "yellow"
+  },
+  {
+   "hex": "#9acd32",
+   "name": "YellowGreen",
+   "keyword": "yellowgreen"
+  }
+ ]
+}

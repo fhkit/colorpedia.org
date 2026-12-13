@@ -1,5 +1,14 @@
 # Log
 
+## 2026-12-13
+* Made the source public: the site files as served on colorpedia.org are in the GitHub repository.
+* Audit of missing names: every source was compared with its upstream page, and well-known standards were checked.
+  New sources: CSS Color 4 named colors, X11 `rgb.txt`, the 267 ISCC-NBS centroids (Munsell, converted to sRGB),
+  Pantone Color of the Year 2000–2027, curated names from 38 English Wikipedia color articles and 7 RAL special
+  colors; plus Argentinian Blue from the English list. 457 names, 427 new colors, 3044 in total.
+  Details and what was left out: [/data/sources.md](/data/sources.md).
+* The app no longer lowercases long acronyms in names (`(ISCC-NBS)`, `UNESCO`, `(SAE/ECE)` instead of `(Iscc-nbs)`).
+
 ## 2026-09-30
 * The map is now four saturation plates (Vivid, Strong, Soft, Muted & greys), each its own hex wheel, switched
   with tabs. Rule and rejected alternatives: [/map/layout-rules.md](/map/layout-rules.md).

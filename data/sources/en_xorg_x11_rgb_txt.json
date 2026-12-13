@@ -1,0 +1,85 @@
+{
+ "source": "https://gitlab.freedesktop.org/xorg/app/rgb/-/raw/master/rgb.txt",
+ "license": "MIT/X11 (X.Org Foundation)",
+ "retrieved": "2026-12-13",
+ "lang": "en",
+ "note": "X11 base color names that CSS does not share with the same value (CSS colors come from en_w3c_css_color_4_named_colors.json). Excluded on purpose: the 519 numbered variants (e.g. SteelBlue3, gray37), which are shade steps rather than names. The X11 values of Gray, Grey, Maroon and Purple differ from CSS; colorpedia already names them Gray (X11 gray), Maroon (X11), Purple (X11), so the import skips the plain names. Any other name that denotes another color in colorpedia gets the suffix ' (X11)'.",
+ "colors": [
+  {
+   "hex": "#bebebe",
+   "name": "Gray"
+  },
+  {
+   "hex": "#bebebe",
+   "name": "Grey"
+  },
+  {
+   "hex": "#bebebe",
+   "name": "X11Gray"
+  },
+  {
+   "hex": "#bebebe",
+   "name": "X11Grey"
+  },
+  {
+   "hex": "#808080",
+   "name": "WebGray"
+  },
+  {
+   "hex": "#808080",
+   "name": "WebGrey"
+  },
+  {
+   "hex": "#000080",
+   "name": "NavyBlue"
+  },
+  {
+   "hex": "#8470ff",
+   "name": "LightSlateBlue"
+  },
+  {
+   "hex": "#00ff00",
+   "name": "Green"
+  },
+  {
+   "hex": "#00ff00",
+   "name": "X11Green"
+  },
+  {
+   "hex": "#008000",
+   "name": "WebGreen"
+  },
+  {
+   "hex": "#eedd82",
+   "name": "LightGoldenrod"
+  },
+  {
+   "hex": "#b03060",
+   "name": "Maroon"
+  },
+  {
+   "hex": "#b03060",
+   "name": "X11Maroon"
+  },
+  {
+   "hex": "#800000",
+   "name": "WebMaroon"
+  },
+  {
+   "hex": "#d02090",
+   "name": "VioletRed (X11)"
+  },
+  {
+   "hex": "#a020f0",
+   "name": "Purple"
+  },
+  {
+   "hex": "#a020f0",
+   "name": "X11Purple"
+  },
+  {
+   "hex": "#800080",
+   "name": "WebPurple"
+  }
+ ]
+}

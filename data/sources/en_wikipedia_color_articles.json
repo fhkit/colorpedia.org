@@ -1,0 +1,649 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Shades_of_red (and the other 'Shades of ...' articles and single-color articles named in 'article')",
+ "license": "CC BY-SA 4.0 (Wikipedia)",
+ "retrieved": "2026-12-13",
+ "lang": "en",
+ "note": "Infobox colors from the English Wikipedia articles Shades of black, blue, brown, chartreuse, cyan, gray, green, magenta, orange, pink, purple, red, rose, violet, white, yellow and the color articles Amber, Aquamarine, Cerulean, Champagne, Fuchsia, Gold, Lemon, Mauve, Navy blue, Olive, Peach, Plum, Ruby, Scarlet, Sienna, Sky blue, Spring green, Steel blue, Tan, Taupe, Teal, Vermilion, whose names were not yet in colorpedia (curated; see the module comment in okf/data/sources.md for what was left out).",
+ "colors": [
+  {
+   "hex": "#131516",
+   "name": "Jet black (RAL 9005)",
+   "article": "Shades of black"
+  },
+  {
+   "hex": "#232b2b",
+   "name": "Charleston green",
+   "article": "Shades of black"
+  },
+  {
+   "hex": "#080808",
+   "name": "Vampire black",
+   "article": "Shades of black"
+  },
+  {
+   "hex": "#082567",
+   "name": "Dark Sapphire",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#1f305e",
+   "name": "Delft Blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#375184",
+   "name": "King Blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#2d5da1",
+   "name": "Medium Sapphire",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#a5dbe5",
+   "name": "Havana Blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#1099d6",
+   "name": "Manganese Blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#0059cf",
+   "name": "Tang Blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#0069b4",
+   "name": "UNESCO blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#1c1cf0",
+   "name": "Bluebonnet",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#246bce",
+   "name": "Celtic Blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#007791",
+   "name": "Duck Blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#15f4ee",
+   "name": "Fluorescent blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#468fea",
+   "name": "Moroccan blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#224c98",
+   "name": "Polynesian Blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#0085ca",
+   "name": "Process Blue C",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#76abdf",
+   "name": "Ruddy Blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#bedbed",
+   "name": "Twin Blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#87d3f8",
+   "name": "Pale azure",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#45b1e8",
+   "name": "Picton Blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#0044ff",
+   "name": "Puerto Rican Blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#5d89ba",
+   "name": "Silver Lake Blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#7c9ed9",
+   "name": "Vista Blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#4b61d1",
+   "name": "Savoy blue",
+   "article": "Shades of blue"
+  },
+  {
+   "hex": "#331800",
+   "name": "Brown (RYB)",
+   "article": "Shades of brown"
+  },
+  {
+   "hex": "#5c5248",
+   "name": "Walnut Brown",
+   "article": "Shades of brown"
+  },
+  {
+   "hex": "#6d4f4b",
+   "name": "Cigar Brown",
+   "article": "Shades of brown"
+  },
+  {
+   "hex": "#f8c898",
+   "name": "Manhattan",
+   "article": "Shades of brown"
+  },
+  {
+   "hex": "#6e403c",
+   "name": "Sable",
+   "article": "Shades of brown"
+  },
+  {
+   "hex": "#dfff00",
+   "name": "Chartreuse (traditional)",
+   "article": "Shades of chartreuse"
+  },
+  {
+   "hex": "#00ff11",
+   "name": "So sour",
+   "article": "Shades of chartreuse"
+  },
+  {
+   "hex": "#8f9779",
+   "name": "Artichoke",
+   "article": "Shades of chartreuse"
+  },
+  {
+   "hex": "#006d6f",
+   "name": "Caribbean Current",
+   "article": "Shades of cyan"
+  },
+  {
+   "hex": "#bebfc5",
+   "name": "French gray",
+   "article": "Shades of gray"
+  },
+  {
+   "hex": "#5e716a",
+   "name": "Gray-green",
+   "article": "Shades of gray"
+  },
+  {
+   "hex": "#404040",
+   "name": "Tundora",
+   "article": "Shades of gray"
+  },
+  {
+   "hex": "#7d7d7c",
+   "name": "Lead Gray",
+   "article": "Shades of gray"
+  },
+  {
+   "hex": "#928e85",
+   "name": "Stone gray",
+   "article": "Shades of gray"
+  },
+  {
+   "hex": "#4c5866",
+   "name": "Marengo",
+   "article": "Shades of gray"
+  },
+  {
+   "hex": "#686a6c",
+   "name": "Nardo gray",
+   "article": "Shades of gray"
+  },
+  {
+   "hex": "#b0a999",
+   "name": "Greige",
+   "article": "Shades of gray"
+  },
+  {
+   "hex": "#354230",
+   "name": "Kombu green",
+   "article": "Shades of green"
+  },
+  {
+   "hex": "#6c7c59",
+   "name": "Reseda green",
+   "article": "Shades of green"
+  },
+  {
+   "hex": "#dadd98",
+   "name": "Green earth",
+   "article": "Shades of green"
+  },
+  {
+   "hex": "#8ace00",
+   "name": "Brat green",
+   "article": "Shades of green"
+  },
+  {
+   "hex": "#477050",
+   "name": "Hungarian green",
+   "article": "Shades of green"
+  },
+  {
+   "hex": "#0d5c33",
+   "name": "NDHU green",
+   "article": "Shades of green"
+  },
+  {
+   "hex": "#3b331c",
+   "name": "Pullman green",
+   "article": "Shades of green"
+  },
+  {
+   "hex": "#55dd33",
+   "name": "SGBUS green",
+   "article": "Shades of green"
+  },
+  {
+   "hex": "#bf3981",
+   "name": "Magnetic magenta",
+   "article": "Shades of magenta"
+  },
+  {
+   "hex": "#843179",
+   "name": "Plum (Crayola)",
+   "article": "Shades of magenta"
+  },
+  {
+   "hex": "#ff8200",
+   "name": "UT orange",
+   "article": "Shades of orange"
+  },
+  {
+   "hex": "#ff8000",
+   "name": "Orange (color wheel)",
+   "article": "Shades of orange"
+  },
+  {
+   "hex": "#f8c8b0",
+   "name": "Apricot Peach",
+   "article": "Shades of orange"
+  },
+  {
+   "hex": "#fe5a1d",
+   "name": "Giants orange",
+   "article": "Shades of orange"
+  },
+  {
+   "hex": "#e8ac41",
+   "name": "Hunyadi yellow",
+   "article": "Shades of orange"
+  },
+  {
+   "hex": "#e8c3ba",
+   "name": "Chilean Pink",
+   "article": "Shades of pink"
+  },
+  {
+   "hex": "#ff5ccd",
+   "name": "Light Deep Pink",
+   "article": "Shades of pink"
+  },
+  {
+   "hex": "#ffcccc",
+   "name": "Lusty gallant",
+   "article": "Shades of pink"
+  },
+  {
+   "hex": "#efc7c5",
+   "name": "Millennial pink",
+   "article": "Shades of pink"
+  },
+  {
+   "hex": "#ff8080",
+   "name": "Pink (RYB)",
+   "article": "Shades of pink"
+  },
+  {
+   "hex": "#f2c1d1",
+   "name": "Fairy Tale",
+   "article": "Shades of pink"
+  },
+  {
+   "hex": "#8d029b",
+   "name": "Mauveine",
+   "article": "Shades of purple"
+  },
+  {
+   "hex": "#4e2a84",
+   "name": "Northwestern Purple",
+   "article": "Shades of purple"
+  },
+  {
+   "hex": "#9a4eae",
+   "name": "Purpureus",
+   "article": "Shades of purple"
+  },
+  {
+   "hex": "#72246c",
+   "name": "Palatinate",
+   "article": "Shades of purple"
+  },
+  {
+   "hex": "#a50021",
+   "name": "Madder",
+   "article": "Shades of red"
+  },
+  {
+   "hex": "#be0032",
+   "name": "Apple red",
+   "article": "Shades of red"
+  },
+  {
+   "hex": "#a42c02",
+   "name": "Batorange",
+   "article": "Shades of red"
+  },
+  {
+   "hex": "#bf4f51",
+   "name": "Bittersweet shimmer",
+   "article": "Shades of red"
+  },
+  {
+   "hex": "#fdbcb4",
+   "name": "Cantaloupe melon",
+   "article": "Shades of red"
+  },
+  {
+   "hex": "#58111a",
+   "name": "Chocolate cosmos",
+   "article": "Shades of red"
+  },
+  {
+   "hex": "#e42313",
+   "name": "Cunard red",
+   "article": "Shades of red"
+  },
+  {
+   "hex": "#d5373a",
+   "name": "Cymbidium red",
+   "article": "Shades of red"
+  },
+  {
+   "hex": "#ff2226",
+   "name": "Fluorescent red",
+   "article": "Shades of red"
+  },
+  {
+   "hex": "#733635",
+   "name": "Garnet",
+   "article": "Shades of red"
+  },
+  {
+   "hex": "#dc343b",
+   "name": "Poppy red",
+   "article": "Shades of red"
+  },
+  {
+   "hex": "#a91101",
+   "name": "Turkey red",
+   "article": "Shades of red"
+  },
+  {
+   "hex": "#a8516e",
+   "name": "China rose",
+   "article": "Shades of rose"
+  },
+  {
+   "hex": "#ed438d",
+   "name": "French (Canada) Rose",
+   "article": "Shades of rose"
+  },
+  {
+   "hex": "#8000ff",
+   "name": "Violet (color wheel)",
+   "article": "Shades of violet"
+  },
+  {
+   "hex": "#f9f6ee",
+   "name": "Bone white",
+   "article": "Shades of white"
+  },
+  {
+   "hex": "#ede6d6",
+   "name": "White Chocolate",
+   "article": "Shades of white"
+  },
+  {
+   "hex": "#edeae0",
+   "name": "Alabaster",
+   "article": "Shades of white"
+  },
+  {
+   "hex": "#fff3ef",
+   "name": "Sunlight",
+   "article": "Shades of white"
+  },
+  {
+   "hex": "#fbffff",
+   "name": "Chalk white",
+   "article": "Shades of white"
+  },
+  {
+   "hex": "#f4f5fa",
+   "name": "White solid",
+   "article": "Shades of white"
+  },
+  {
+   "hex": "#fcffa4",
+   "name": "Calamansi",
+   "article": "Shades of yellow"
+  },
+  {
+   "hex": "#dfff00",
+   "name": "Chartreuse yellow",
+   "article": "Shades of yellow"
+  },
+  {
+   "hex": "#fdcc01",
+   "name": "Orpiment",
+   "article": "Shades of yellow"
+  },
+  {
+   "hex": "#f7d917",
+   "name": "Tartrazine",
+   "article": "Shades of yellow"
+  },
+  {
+   "hex": "#ff7e00",
+   "name": "Amber (SAE/ECE)",
+   "article": "Amber (color)"
+  },
+  {
+   "hex": "#00dfff",
+   "name": "Aquamarine (RGB)",
+   "article": "Aquamarine (color)"
+  },
+  {
+   "hex": "#269dce",
+   "name": "Curious Blue",
+   "article": "Cerulean"
+  },
+  {
+   "hex": "#c2b280",
+   "name": "Dark champagne",
+   "article": "Champagne (color)"
+  },
+  {
+   "hex": "#cc397b",
+   "name": "Fuchsia Purple",
+   "article": "Fuchsia (color)"
+  },
+  {
+   "hex": "#ffc627",
+   "name": "ASU Gold",
+   "article": "Gold (color)"
+  },
+  {
+   "hex": "#c6930a",
+   "name": "Cal Poly Pomona Gold",
+   "article": "Gold (color)"
+  },
+  {
+   "hex": "#c5bc42",
+   "name": "Gold Medal",
+   "article": "Gold (color)"
+  },
+  {
+   "hex": "#fdb515",
+   "name": "California Gold",
+   "article": "Gold (color)"
+  },
+  {
+   "hex": "#f1b82d",
+   "name": "MU Gold",
+   "article": "Gold (color)"
+  },
+  {
+   "hex": "#f8d810",
+   "name": "Candlelight",
+   "article": "Gold (color)"
+  },
+  {
+   "hex": "#f5c71a",
+   "name": "Deep Lemon",
+   "article": "Lemon (color)"
+  },
+  {
+   "hex": "#e285ff",
+   "name": "Mauve (Crayola)",
+   "article": "Mauve"
+  },
+  {
+   "hex": "#022a3a",
+   "name": "U.S. Navy blue",
+   "article": "Navy blue"
+  },
+  {
+   "hex": "#2b2e43",
+   "name": "Peacoat",
+   "article": "Navy blue"
+  },
+  {
+   "hex": "#544f3d",
+   "name": "Olive drab camouflage",
+   "article": "Olive (color)"
+  },
+  {
+   "hex": "#ffdbb6",
+   "name": "Peach (RYB)",
+   "article": "Peach (color)"
+  },
+  {
+   "hex": "#c2938d",
+   "name": "Plum (RYB)",
+   "article": "Plum (color)"
+  },
+  {
+   "hex": "#aa4069",
+   "name": "Medium Ruby",
+   "article": "Ruby (color)"
+  },
+  {
+   "hex": "#843f5b",
+   "name": "Deep Ruby",
+   "article": "Ruby (color)"
+  },
+  {
+   "hex": "#fc2847",
+   "name": "Scarlet (Crayola)",
+   "article": "Scarlet (color)"
+  },
+  {
+   "hex": "#cc0000",
+   "name": "Boston University Scarlet",
+   "article": "Scarlet (color)"
+  },
+  {
+   "hex": "#965434",
+   "name": "Raw sienna (Italian)",
+   "article": "Sienna"
+  },
+  {
+   "hex": "#623034",
+   "name": "Burnt sienna (Italian)",
+   "article": "Sienna"
+  },
+  {
+   "hex": "#80daeb",
+   "name": "Medium sky blue",
+   "article": "Sky blue"
+  },
+  {
+   "hex": "#4fffb0",
+   "name": "Bright mint",
+   "article": "Spring green"
+  },
+  {
+   "hex": "#00563b",
+   "name": "Castleton green",
+   "article": "Spring green"
+  },
+  {
+   "hex": "#00853e",
+   "name": "UNT green",
+   "article": "Spring green"
+  },
+  {
+   "hex": "#1b4d3e",
+   "name": "Brunswick green",
+   "article": "Spring green"
+  },
+  {
+   "hex": "#0081ab",
+   "name": "Steel Blue (Crayola)",
+   "article": "Steel blue"
+  },
+  {
+   "hex": "#fdd9b5",
+   "name": "Sandy Tan",
+   "article": "Tan (color)"
+  },
+  {
+   "hex": "#674c47",
+   "name": "Taupe Brown",
+   "article": "Taupe"
+  },
+  {
+   "hex": "#927c66",
+   "name": "Taupe Beige",
+   "article": "Taupe"
+  },
+  {
+   "hex": "#255456",
+   "name": "Deep sea green",
+   "article": "Teal"
+  },
+  {
+   "hex": "#d9603b",
+   "name": "Medium Vermilion",
+   "article": "Vermilion"
+  }
+ ]
+}

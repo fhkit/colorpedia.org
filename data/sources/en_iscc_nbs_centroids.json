@@ -1,0 +1,1673 @@
+{
+ "source": "Kelly, K. L. (1958). Central notations for the revised ISCC-NBS color-name blocks. J. Res. NBS 61(5):427, RP2911, Table 1. https://nvlpubs.nist.gov/nistpubs/jres/61/jresv61n5p427_A1b.pdf",
+ "license": "Public domain (work of the U.S. National Bureau of Standards)",
+ "retrieved": "2026-12-13",
+ "lang": "en",
+ "note": "Names are the 267 ISCC-NBS level-3 color names in Title Case with the suffix ' (ISCC-NBS)'; code is the block number. munsell is the central notation as printed ('+', '-', '*' dropped). hex is computed here: Munsell renotation -> CIE xyY (Illuminant C, 2 deg, ASTM D1535 values; colour-science 0.4.7) -> Bradford adaptation C->D65 -> sRGB; colors outside sRGB (gamut_mapped) are brought in with the CSS Color 4 gamut-mapping algorithm (OKLCh chroma reduction). Block 198 is printed '7. PB'; 7.0PB is used. Block 81 is printed 'dark grayish yellow brown'; the dictionary name 'dark grayish yellowish brown' is used.",
+ "colors": [
+  {
+   "hex": "#ff8493",
+   "name": "Vivid Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 1",
+   "munsell": "1.5R 7/13",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#ff9ea5",
+   "name": "Strong Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 2",
+   "munsell": "1.5R 7.5/9.1",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#e46e7b",
+   "name": "Deep Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 3",
+   "munsell": "1.9R 6.0/11.1"
+  },
+  {
+   "hex": "#ffc9c9",
+   "name": "Light Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 4",
+   "munsell": "2.5R 8.6/5.2",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#dda4a5",
+   "name": "Moderate Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 5",
+   "munsell": "2.5R 7.2/5.2"
+  },
+  {
+   "hex": "#c38284",
+   "name": "Dark Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 6",
+   "munsell": "2.5R 6.0/6.0"
+  },
+  {
+   "hex": "#eed9d8",
+   "name": "Pale Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 7",
+   "munsell": "2.5R 8.8/2.3"
+  },
+  {
+   "hex": "#c4adad",
+   "name": "Grayish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 8",
+   "munsell": "2.5R 7.2/2.3"
+  },
+  {
+   "hex": "#efe7e5",
+   "name": "Pinkish White (ISCC-NBS)",
+   "code": "ISCC-NBS 9",
+   "munsell": "7.6R 9.2/1.0"
+  },
+  {
+   "hex": "#c3b8b6",
+   "name": "Pinkish Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 10",
+   "munsell": "7.6R 7.5/1.0"
+  },
+  {
+   "hex": "#c10430",
+   "name": "Vivid Red (ISCC-NBS)",
+   "code": "ISCC-NBS 11",
+   "munsell": "5R 4/15"
+  },
+  {
+   "hex": "#c13c4b",
+   "name": "Strong Red (ISCC-NBS)",
+   "code": "ISCC-NBS 12",
+   "munsell": "4.0R 4.5/12.0"
+  },
+  {
+   "hex": "#85102a",
+   "name": "Deep Red (ISCC-NBS)",
+   "code": "ISCC-NBS 13",
+   "munsell": "5.0R 2.8/9.9"
+  },
+  {
+   "hex": "#560021",
+   "name": "Very Deep Red (ISCC-NBS)",
+   "code": "ISCC-NBS 14",
+   "munsell": "5.0R 1.4/9.0",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#b04c52",
+   "name": "Moderate Red (ISCC-NBS)",
+   "code": "ISCC-NBS 15",
+   "munsell": "4.0R 4.5/9.1"
+  },
+  {
+   "hex": "#732a33",
+   "name": "Dark Red (ISCC-NBS)",
+   "code": "ISCC-NBS 16",
+   "munsell": "4.5R 2.8/6.8"
+  },
+  {
+   "hex": "#3f0d21",
+   "name": "Very Dark Red (ISCC-NBS)",
+   "code": "ISCC-NBS 17",
+   "munsell": "3.5R 1.2/4.9"
+  },
+  {
+   "hex": "#b08a88",
+   "name": "Light Grayish Red (ISCC-NBS)",
+   "code": "ISCC-NBS 18",
+   "munsell": "4.9R 6.0/3.4"
+  },
+  {
+   "hex": "#945e5d",
+   "name": "Grayish Red (ISCC-NBS)",
+   "code": "ISCC-NBS 19",
+   "munsell": "4.6R 4.5/4.7"
+  },
+  {
+   "hex": "#54393c",
+   "name": "Dark Grayish Red (ISCC-NBS)",
+   "code": "ISCC-NBS 20",
+   "munsell": "3.5R 2.7/2.2"
+  },
+  {
+   "hex": "#2c191e",
+   "name": "Blackish Red (ISCC-NBS)",
+   "code": "ISCC-NBS 21",
+   "munsell": "3.5R 1.1/1.6"
+  },
+  {
+   "hex": "#908482",
+   "name": "Reddish Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 22",
+   "munsell": "6.5R 5.5/1.1"
+  },
+  {
+   "hex": "#5f504f",
+   "name": "Dark Reddish Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 23",
+   "munsell": "6.0R 3.5/1.1"
+  },
+  {
+   "hex": "#1a1a1a",
+   "name": "Reddish Black (ISCC-NBS)",
+   "code": "ISCC-NBS 24",
+   "munsell": "6.0R 0.9/0.8"
+  },
+  {
+   "hex": "#ff886c",
+   "name": "Vivid Yellowish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 25",
+   "munsell": "8.0R 7/13",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#ff9f89",
+   "name": "Strong Yellowish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 26",
+   "munsell": "8.0R 7.5/9.0",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#ef6864",
+   "name": "Deep Yellowish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 27",
+   "munsell": "5.6R 6.0/12.4"
+  },
+  {
+   "hex": "#ffcbb5",
+   "name": "Light Yellowish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 28",
+   "munsell": "0.7YR 8.6/4.8",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#dda693",
+   "name": "Moderate Yellowish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 29",
+   "munsell": "0.7YR 7.2/4.8"
+  },
+  {
+   "hex": "#c48279",
+   "name": "Dark Yellowish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 30",
+   "munsell": "7.0R 6.0/6.0"
+  },
+  {
+   "hex": "#f1d9ce",
+   "name": "Pale Yellowish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 31",
+   "munsell": "2.1YR 8.8/2.2"
+  },
+  {
+   "hex": "#c7ada5",
+   "name": "Grayish Yellowish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 32",
+   "munsell": "0.5YR 7.2/2.3"
+  },
+  {
+   "hex": "#c5af9d",
+   "name": "Brownish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 33",
+   "munsell": "6.5YR 7.2/2.2"
+  },
+  {
+   "hex": "#ec5119",
+   "name": "Vivid Reddish Orange (ISCC-NBS)",
+   "code": "ISCC-NBS 34",
+   "munsell": "9.5R 5.5/15.5"
+  },
+  {
+   "hex": "#dc603a",
+   "name": "Strong Reddish Orange (ISCC-NBS)",
+   "code": "ISCC-NBS 35",
+   "munsell": "9.5R 5.5/12.0"
+  },
+  {
+   "hex": "#ad3619",
+   "name": "Deep Reddish Orange (ISCC-NBS)",
+   "code": "ISCC-NBS 36",
+   "munsell": "9.5R 4.0/12.0"
+  },
+  {
+   "hex": "#cc6b4f",
+   "name": "Moderate Reddish Orange (ISCC-NBS)",
+   "code": "ISCC-NBS 37",
+   "munsell": "9.5R 5.5/9.1"
+  },
+  {
+   "hex": "#a0432e",
+   "name": "Dark Reddish Orange (ISCC-NBS)",
+   "code": "ISCC-NBS 38",
+   "munsell": "9.5R 4.0/9.1"
+  },
+  {
+   "hex": "#b77660",
+   "name": "Grayish Reddish Orange (ISCC-NBS)",
+   "code": "ISCC-NBS 39",
+   "munsell": "0.5YR 5.5/6.0"
+  },
+  {
+   "hex": "#8c1b00",
+   "name": "Strong Reddish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 40",
+   "munsell": "0.5YR 3.0/11.2",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#540012",
+   "name": "Deep Reddish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 41",
+   "munsell": "9.8R 1.5/7.5"
+  },
+  {
+   "hex": "#aa7c6d",
+   "name": "Light Reddish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 42",
+   "munsell": "0.5YR 5.5/4.1"
+  },
+  {
+   "hex": "#7b4136",
+   "name": "Moderate Reddish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 43",
+   "munsell": "9.6R 3.4/5.2"
+  },
+  {
+   "hex": "#3d1619",
+   "name": "Dark Reddish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 44",
+   "munsell": "9.5R 1.3/3.6"
+  },
+  {
+   "hex": "#9b8175",
+   "name": "Light Grayish Reddish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 45",
+   "munsell": "3.0YR 5.5/2.3"
+  },
+  {
+   "hex": "#674a45",
+   "name": "Grayish Reddish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 46",
+   "munsell": "9.9R 3.4/2.3"
+  },
+  {
+   "hex": "#412b29",
+   "name": "Dark Grayish Reddish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 47",
+   "munsell": "9.5R 2.0/2.0"
+  },
+  {
+   "hex": "#fb8300",
+   "name": "Vivid Orange (ISCC-NBS)",
+   "code": "ISCC-NBS 48",
+   "munsell": "4.5YR 6.6/16",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#ffb671",
+   "name": "Brilliant Orange (ISCC-NBS)",
+   "code": "ISCC-NBS 49",
+   "munsell": "4.5YR 8.0/12.1",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#ed8629",
+   "name": "Strong Orange (ISCC-NBS)",
+   "code": "ISCC-NBS 50",
+   "munsell": "4.5YR 6.5/12.1"
+  },
+  {
+   "hex": "#bd6000",
+   "name": "Deep Orange (ISCC-NBS)",
+   "code": "ISCC-NBS 51",
+   "munsell": "4.5YR 5.0/12.1",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#ffb67b",
+   "name": "Light Orange (ISCC-NBS)",
+   "code": "ISCC-NBS 52",
+   "munsell": "4.5YR 8/8.1",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#da8f58",
+   "name": "Moderate Orange (ISCC-NBS)",
+   "code": "ISCC-NBS 53",
+   "munsell": "4.6YR 6.5/8.1"
+  },
+  {
+   "hex": "#b06732",
+   "name": "Brownish Orange (ISCC-NBS)",
+   "code": "ISCC-NBS 54",
+   "munsell": "4.5YR 5.0/8.2"
+  },
+  {
+   "hex": "#83420b",
+   "name": "Strong Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 55",
+   "munsell": "5.0YR 3.5/8"
+  },
+  {
+   "hex": "#552505",
+   "name": "Deep Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 56",
+   "munsell": "5.0YR 2.1/6"
+  },
+  {
+   "hex": "#a97d5e",
+   "name": "Light Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 57",
+   "munsell": "5.5YR 5.5/4.6"
+  },
+  {
+   "hex": "#704b34",
+   "name": "Moderate Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 58",
+   "munsell": "5.5YR 3.5/3.9"
+  },
+  {
+   "hex": "#421f0e",
+   "name": "Dark Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 59",
+   "munsell": "5.5YR 1.6/3.6"
+  },
+  {
+   "hex": "#998272",
+   "name": "Light Grayish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 60",
+   "munsell": "6.5YR 5.5/2.2"
+  },
+  {
+   "hex": "#654f43",
+   "name": "Grayish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 61",
+   "munsell": "5.6YR 3.5/2.0"
+  },
+  {
+   "hex": "#3d2d26",
+   "name": "Dark Grayish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 62",
+   "munsell": "5.5YR 2.0/1.7"
+  },
+  {
+   "hex": "#8f847d",
+   "name": "Light Brownish Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 63",
+   "munsell": "6.8YR 5.5/1.0"
+  },
+  {
+   "hex": "#5c524c",
+   "name": "Brownish Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 64",
+   "munsell": "6.4YR 3.5/0.9"
+  },
+  {
+   "hex": "#181818",
+   "name": "Brownish Black (ISCC-NBS)",
+   "code": "ISCC-NBS 65",
+   "munsell": "7.5YR 0.8/0.8"
+  },
+  {
+   "hex": "#f7a100",
+   "name": "Vivid Orange Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 66",
+   "munsell": "9.0YR 7.2/16",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#ffc75d",
+   "name": "Brilliant Orange Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 67",
+   "munsell": "9.0YR 8.4/12.1",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#f0a311",
+   "name": "Strong Orange Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 68",
+   "munsell": "9.0YR 7.2/12.1"
+  },
+  {
+   "hex": "#cc8400",
+   "name": "Deep Orange Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 69",
+   "munsell": "9.0YR 6.0/12.1",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#ffcd77",
+   "name": "Light Orange Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 70",
+   "munsell": "9.0YR 8.6/8.1",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#e2a857",
+   "name": "Moderate Orange Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 71",
+   "munsell": "9.0YR 7.2/8.1"
+  },
+  {
+   "hex": "#c18839",
+   "name": "Dark Orange Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 72",
+   "munsell": "9.0YR 6.0/8.1"
+  },
+  {
+   "hex": "#f7d2a3",
+   "name": "Pale Orange Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 73",
+   "munsell": "9.1YR 8.6/4.4"
+  },
+  {
+   "hex": "#9d6300",
+   "name": "Strong Yellowish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 74",
+   "munsell": "9.0YR 4.6/9.6",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#623d05",
+   "name": "Deep Yellowish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 75",
+   "munsell": "9.5YR 2.9/6"
+  },
+  {
+   "hex": "#c29d70",
+   "name": "Light Yellowish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 76",
+   "munsell": "9.2YR 6.6/4.7"
+  },
+  {
+   "hex": "#866743",
+   "name": "Moderate Yellowish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 77",
+   "munsell": "9.5YR 4.5/4.0"
+  },
+  {
+   "hex": "#493015",
+   "name": "Dark Yellowish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 78",
+   "munsell": "9.5YR 2.2/3.7"
+  },
+  {
+   "hex": "#af9b83",
+   "name": "Light Grayish Yellowish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 79",
+   "munsell": "9.5YR 6.4/2.4"
+  },
+  {
+   "hex": "#7e6c59",
+   "name": "Grayish Yellowish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 80",
+   "munsell": "9.5YR 4.6/2.1"
+  },
+  {
+   "hex": "#45372b",
+   "name": "Dark Grayish Yellowish Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 81",
+   "munsell": "9.5YR 2.4/1.8"
+  },
+  {
+   "hex": "#edbe00",
+   "name": "Vivid Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 82",
+   "munsell": "4.0Y 7.8/14.5",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#ffdb58",
+   "name": "Brilliant Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 83",
+   "munsell": "4.0Y 8.8/9.5",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#d4af2e",
+   "name": "Strong Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 84",
+   "munsell": "4.0Y 7.2/9.5"
+  },
+  {
+   "hex": "#b38f00",
+   "name": "Deep Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 85",
+   "munsell": "4.0Y 6.0/9.5",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#f8dc82",
+   "name": "Light Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 86",
+   "munsell": "4.0Y 8.8/6.6"
+  },
+  {
+   "hex": "#cdb05d",
+   "name": "Moderate Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 87",
+   "munsell": "4.0Y 7.2/6.6"
+  },
+  {
+   "hex": "#ad913f",
+   "name": "Dark Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 88",
+   "munsell": "4.0Y 6.0/6.6"
+  },
+  {
+   "hex": "#f0e0ac",
+   "name": "Pale Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 89",
+   "munsell": "4.2Y 8.9/3.6"
+  },
+  {
+   "hex": "#c2b283",
+   "name": "Grayish Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 90",
+   "munsell": "4.2Y 7.2/3.6"
+  },
+  {
+   "hex": "#a59260",
+   "name": "Dark Grayish Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 91",
+   "munsell": "4.0Y 6.0/4.1"
+  },
+  {
+   "hex": "#eee8d8",
+   "name": "Yellowish White (ISCC-NBS)",
+   "code": "ISCC-NBS 92",
+   "munsell": "4.1Y 9.2/1.3"
+  },
+  {
+   "hex": "#c1baa8",
+   "name": "Yellowish Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 93",
+   "munsell": "4.1Y 7.5/1.3"
+  },
+  {
+   "hex": "#9a7405",
+   "name": "Light Olive Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 94",
+   "munsell": "2.5Y 5.0/8.4"
+  },
+  {
+   "hex": "#6c4f0c",
+   "name": "Moderate Olive Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 95",
+   "munsell": "2.5Y 3.5/6"
+  },
+  {
+   "hex": "#382a14",
+   "name": "Dark Olive Brown (ISCC-NBS)",
+   "code": "ISCC-NBS 96",
+   "munsell": "2.5Y 1.8/2.5"
+  },
+  {
+   "hex": "#d1c800",
+   "name": "Vivid Greenish Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 97",
+   "munsell": "9.5Y 7.8/14.5",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#ebe250",
+   "name": "Brilliant Greenish Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 98",
+   "munsell": "9.5Y 8.8/9.5"
+  },
+  {
+   "hex": "#bfb722",
+   "name": "Strong Greenish Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 99",
+   "munsell": "9.5Y 7.2/9.5"
+  },
+  {
+   "hex": "#9e9700",
+   "name": "Deep Greenish Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 100",
+   "munsell": "9.5Y 6.0/9.5",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#e8e27d",
+   "name": "Light Greenish Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 101",
+   "munsell": "9.5Y 8.8/6.6"
+  },
+  {
+   "hex": "#bcb659",
+   "name": "Moderate Greenish Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 102",
+   "munsell": "9.5Y 7.2/6.6"
+  },
+  {
+   "hex": "#9c973a",
+   "name": "Dark Greenish Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 103",
+   "munsell": "9.5Y 6.0/6.6"
+  },
+  {
+   "hex": "#e8e3a3",
+   "name": "Pale Greenish Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 104",
+   "munsell": "9.5Y 8.9/4.1"
+  },
+  {
+   "hex": "#b9b57b",
+   "name": "Grayish Greenish Yellow (ISCC-NBS)",
+   "code": "ISCC-NBS 105",
+   "munsell": "9.5Y 7.2/4.1"
+  },
+  {
+   "hex": "#8a7e00",
+   "name": "Light Olive (ISCC-NBS)",
+   "code": "ISCC-NBS 106",
+   "munsell": "8.1Y 5.1/8.0",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#5e5407",
+   "name": "Moderate Olive (ISCC-NBS)",
+   "code": "ISCC-NBS 107",
+   "munsell": "8.0Y 3.5/5.8"
+  },
+  {
+   "hex": "#312b04",
+   "name": "Dark Olive (ISCC-NBS)",
+   "code": "ISCC-NBS 108",
+   "munsell": "8.0Y 1.7/3.2"
+  },
+  {
+   "hex": "#8c8768",
+   "name": "Light Grayish Olive (ISCC-NBS)",
+   "code": "ISCC-NBS 109",
+   "munsell": "8.3Y 5.5/2.4"
+  },
+  {
+   "hex": "#59543a",
+   "name": "Grayish Olive (ISCC-NBS)",
+   "code": "ISCC-NBS 110",
+   "munsell": "8.1Y 3.5/2.3"
+  },
+  {
+   "hex": "#343120",
+   "name": "Dark Grayish Olive (ISCC-NBS)",
+   "code": "ISCC-NBS 111",
+   "munsell": "8.0Y 2.0/2.0"
+  },
+  {
+   "hex": "#8a8776",
+   "name": "Light Olive Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 112",
+   "munsell": "7.4Y 5.5/1.3"
+  },
+  {
+   "hex": "#565449",
+   "name": "Olive Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 113",
+   "munsell": "8.1Y 3.5/1.0"
+  },
+  {
+   "hex": "#1a1a1a",
+   "name": "Olive Black (ISCC-NBS)",
+   "code": "ISCC-NBS 114",
+   "munsell": "9.0Y 0.9/0.8"
+  },
+  {
+   "hex": "#a0ca00",
+   "name": "Vivid Yellow Green (ISCC-NBS)",
+   "code": "ISCC-NBS 115",
+   "munsell": "5.0GY 7.5/14.5",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#c5e25c",
+   "name": "Brilliant Yellow Green (ISCC-NBS)",
+   "code": "ISCC-NBS 116",
+   "munsell": "5.0GY 8.5/9.1"
+  },
+  {
+   "hex": "#819f1e",
+   "name": "Strong Yellow Green (ISCC-NBS)",
+   "code": "ISCC-NBS 117",
+   "munsell": "5.0GY 6.0/9.1"
+  },
+  {
+   "hex": "#4d6a00",
+   "name": "Deep Yellow Green (ISCC-NBS)",
+   "code": "ISCC-NBS 118",
+   "munsell": "5.0GY 4.0/9.1",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#d0e093",
+   "name": "Light Yellow Green (ISCC-NBS)",
+   "code": "ISCC-NBS 119",
+   "munsell": "5.0GY 8.6/5.2"
+  },
+  {
+   "hex": "#899b59",
+   "name": "Moderate Yellow Green (ISCC-NBS)",
+   "code": "ISCC-NBS 120",
+   "munsell": "5.0GY 6.0/5.2"
+  },
+  {
+   "hex": "#dadeba",
+   "name": "Pale Yellow Green (ISCC-NBS)",
+   "code": "ISCC-NBS 121",
+   "munsell": "3.5GY 8.7/2.2"
+  },
+  {
+   "hex": "#92997c",
+   "name": "Grayish Yellow Green (ISCC-NBS)",
+   "code": "ISCC-NBS 122",
+   "munsell": "4.4GY 6.1/2.2"
+  },
+  {
+   "hex": "#3a5500",
+   "name": "Strong Olive Green (ISCC-NBS)",
+   "code": "ISCC-NBS 123",
+   "munsell": "5.0GY 3.2/7.8",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#274100",
+   "name": "Deep Olive Green (ISCC-NBS)",
+   "code": "ISCC-NBS 124",
+   "munsell": "5.0GY 2.4/7.1",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#485a20",
+   "name": "Moderate Olive Green (ISCC-NBS)",
+   "code": "ISCC-NBS 125",
+   "munsell": "5.0GY 3.5/5.2"
+  },
+  {
+   "hex": "#23310e",
+   "name": "Dark Olive Green (ISCC-NBS)",
+   "code": "ISCC-NBS 126",
+   "munsell": "5.0GY 1.8/3.7"
+  },
+  {
+   "hex": "#4f5740",
+   "name": "Grayish Olive Green (ISCC-NBS)",
+   "code": "ISCC-NBS 127",
+   "munsell": "5.0GY 3.5/2.2"
+  },
+  {
+   "hex": "#2e3325",
+   "name": "Dark Grayish Olive Green (ISCC-NBS)",
+   "code": "ISCC-NBS 128",
+   "munsell": "5.0GY 2.0/2.0"
+  },
+  {
+   "hex": "#00cb35",
+   "name": "Vivid Yellowish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 129",
+   "munsell": "0.5G 7/15.5",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#83dc82",
+   "name": "Brilliant Yellowish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 130",
+   "munsell": "0.5G 8.0/9.1"
+  },
+  {
+   "hex": "#3b9948",
+   "name": "Strong Yellowish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 131",
+   "munsell": "0.5G 5.5/9.1"
+  },
+  {
+   "hex": "#006419",
+   "name": "Deep Yellowish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 132",
+   "munsell": "0.5G 3.5/11.5",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#003c0e",
+   "name": "Very Deep Yellowish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 133",
+   "munsell": "0.5G 2.0/9.2",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#c0f3bc",
+   "name": "Very Light Yellowish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 134",
+   "munsell": "0.5G 9.1/5.1"
+  },
+  {
+   "hex": "#96c794",
+   "name": "Light Yellowish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 135",
+   "munsell": "0.5G 7.5/5.1"
+  },
+  {
+   "hex": "#639265",
+   "name": "Moderate Yellowish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 136",
+   "munsell": "0.5G 5.5/5.1"
+  },
+  {
+   "hex": "#305d37",
+   "name": "Dark Yellowish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 137",
+   "munsell": "0.5G 3.5/5.1"
+  },
+  {
+   "hex": "#002f11",
+   "name": "Very Dark Yellowish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 138",
+   "munsell": "0.5G 1.5/4.9",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#008e6b",
+   "name": "Vivid Green (ISCC-NBS)",
+   "code": "ISCC-NBS 139",
+   "munsell": "6.5G 5.2/18",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#41cf9c",
+   "name": "Brilliant Green (ISCC-NBS)",
+   "code": "ISCC-NBS 140",
+   "munsell": "6.0G 7.4/9.1"
+  },
+  {
+   "hex": "#007f59",
+   "name": "Strong Green (ISCC-NBS)",
+   "code": "ISCC-NBS 141",
+   "munsell": "6.0G 4.5/9.1",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#00412d",
+   "name": "Deep Green (ISCC-NBS)",
+   "code": "ISCC-NBS 142",
+   "munsell": "6.0G 2.3/9.1",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#9de8c4",
+   "name": "Very Light Green (ISCC-NBS)",
+   "code": "ISCC-NBS 143",
+   "munsell": "6.0G 8.6/5.1"
+  },
+  {
+   "hex": "#6bae90",
+   "name": "Light Green (ISCC-NBS)",
+   "code": "ISCC-NBS 144",
+   "munsell": "6.0G 6.5/5.1"
+  },
+  {
+   "hex": "#36795f",
+   "name": "Moderate Green (ISCC-NBS)",
+   "code": "ISCC-NBS 145",
+   "munsell": "6.0G 4.5/5.1"
+  },
+  {
+   "hex": "#064a37",
+   "name": "Dark Green (ISCC-NBS)",
+   "code": "ISCC-NBS 146",
+   "munsell": "6.0G 2.7/5.0"
+  },
+  {
+   "hex": "#002a1b",
+   "name": "Very Dark Green (ISCC-NBS)",
+   "code": "ISCC-NBS 147",
+   "munsell": "6.0G 1.3/4.9",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#c4e1d5",
+   "name": "Very Pale Green (ISCC-NBS)",
+   "code": "ISCC-NBS 148",
+   "munsell": "9.0G 8.7/1.8"
+  },
+  {
+   "hex": "#8da69c",
+   "name": "Pale Green (ISCC-NBS)",
+   "code": "ISCC-NBS 149",
+   "munsell": "9.0G 6.5/1.8"
+  },
+  {
+   "hex": "#5c716a",
+   "name": "Grayish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 150",
+   "munsell": "9.0G 4.5/1.8"
+  },
+  {
+   "hex": "#374641",
+   "name": "Dark Grayish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 151",
+   "munsell": "9.0G 2.8/1.6"
+  },
+  {
+   "hex": "#16211d",
+   "name": "Blackish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 152",
+   "munsell": "9.0G 1.1/1.4"
+  },
+  {
+   "hex": "#e0ebe6",
+   "name": "Greenish White (ISCC-NBS)",
+   "code": "ISCC-NBS 153",
+   "munsell": "7.0G 9.2/0.8"
+  },
+  {
+   "hex": "#b2bdb8",
+   "name": "Light Greenish Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 154",
+   "munsell": "7.0G 7.5/0.8"
+  },
+  {
+   "hex": "#7f8984",
+   "name": "Greenish Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 155",
+   "munsell": "7.0G 5.5/0.8"
+  },
+  {
+   "hex": "#4d5652",
+   "name": "Dark Greenish Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 156",
+   "munsell": "7.0G 3.5/0.8"
+  },
+  {
+   "hex": "#1a1a1a",
+   "name": "Greenish Black (ISCC-NBS)",
+   "code": "ISCC-NBS 157",
+   "munsell": "7.5G 0.9/0.7"
+  },
+  {
+   "hex": "#008f86",
+   "name": "Vivid Bluish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 158",
+   "munsell": "4.5BG 5.3/15.5",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#00ccbb",
+   "name": "Brilliant Bluish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 159",
+   "munsell": "4.5BG 7.3/9.0",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#007b74",
+   "name": "Strong Bluish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 160",
+   "munsell": "4.5BG 4.5/9.0",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#003f3d",
+   "name": "Deep Bluish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 161",
+   "munsell": "4.5BG 2.3/9.0",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#92e5d6",
+   "name": "Very Light Bluish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 162",
+   "munsell": "4.5BG 8.5/5.0"
+  },
+  {
+   "hex": "#61aea4",
+   "name": "Light Bluish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 163",
+   "munsell": "4.5BG 6.5/5.0"
+  },
+  {
+   "hex": "#297872",
+   "name": "Moderate Bluish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 164",
+   "munsell": "4.5BG 4.5/5.0"
+  },
+  {
+   "hex": "#004a48",
+   "name": "Dark Bluish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 165",
+   "munsell": "4.5BG 2.7/5.0",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#002929",
+   "name": "Very Dark Bluish Green (ISCC-NBS)",
+   "code": "ISCC-NBS 166",
+   "munsell": "4.5BG 1.3/4.9",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#008ba4",
+   "name": "Vivid Greenish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 167",
+   "munsell": "4.5B 5.2/13",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#00b9d8",
+   "name": "Brilliant Greenish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 168",
+   "munsell": "4.5B 6.8/9.0",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#007893",
+   "name": "Strong Greenish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 169",
+   "munsell": "4.5B 4.5/9.0",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#004251",
+   "name": "Deep Greenish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 170",
+   "munsell": "4.5B 2.5/9.0",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#8ed9e9",
+   "name": "Very Light Greenish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 171",
+   "munsell": "4.5B 8.2/5.2"
+  },
+  {
+   "hex": "#65abbb",
+   "name": "Light Greenish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 172",
+   "munsell": "4.5B 6.5/5.2"
+  },
+  {
+   "hex": "#2c7688",
+   "name": "Moderate Greenish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 173",
+   "munsell": "4.5B 4.5/5.2"
+  },
+  {
+   "hex": "#00485b",
+   "name": "Dark Greenish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 174",
+   "munsell": "4.5B 2.7/5.0",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#002736",
+   "name": "Very Dark Greenish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 175",
+   "munsell": "4.5B 1.3/4.9",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#006ca4",
+   "name": "Vivid Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 176",
+   "munsell": "3.0PB 4.2/15",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#43a4ec",
+   "name": "Brilliant Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 177",
+   "munsell": "3.0PB 6.4/11.0"
+  },
+  {
+   "hex": "#006aaf",
+   "name": "Strong Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 178",
+   "munsell": "3.0PB 4.2/11.0",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#00355a",
+   "name": "Deep Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 179",
+   "munsell": "3.0PB 2.0/9.0",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#98d4ff",
+   "name": "Very Light Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 180",
+   "munsell": "2.4PB 8.2/7.2",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#72a5d2",
+   "name": "Light Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 181",
+   "munsell": "2.7PB 6.5/7.3"
+  },
+  {
+   "hex": "#356996",
+   "name": "Moderate Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 182",
+   "munsell": "2.9PB 4.2/7.2"
+  },
+  {
+   "hex": "#042c4b",
+   "name": "Dark Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 183",
+   "munsell": "2.8PB 1.7/5.0"
+  },
+  {
+   "hex": "#bfd6e5",
+   "name": "Very Pale Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 184",
+   "munsell": "0.9PB 8.4/3.0"
+  },
+  {
+   "hex": "#8ea3b2",
+   "name": "Pale Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 185",
+   "munsell": "0.9PB 6.5/3.0"
+  },
+  {
+   "hex": "#526879",
+   "name": "Grayish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 186",
+   "munsell": "0.9PB 4.2/3.0"
+  },
+  {
+   "hex": "#31404b",
+   "name": "Dark Grayish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 187",
+   "munsell": "9.5B 2.6/1.9"
+  },
+  {
+   "hex": "#152028",
+   "name": "Blackish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 188",
+   "munsell": "9.5B 1.1/1.5"
+  },
+  {
+   "hex": "#e0e7ea",
+   "name": "Bluish White (ISCC-NBS)",
+   "code": "ISCC-NBS 189",
+   "munsell": "9.5B 9.1/1.0"
+  },
+  {
+   "hex": "#b4bcc0",
+   "name": "Light Bluish Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 190",
+   "munsell": "9.5B 7.5/1.0"
+  },
+  {
+   "hex": "#80888c",
+   "name": "Bluish Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 191",
+   "munsell": "9.5B 5.5/1.0"
+  },
+  {
+   "hex": "#4d555a",
+   "name": "Dark Bluish Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 192",
+   "munsell": "9.5B 3.5/1.0"
+  },
+  {
+   "hex": "#191d20",
+   "name": "Bluish Black (ISCC-NBS)",
+   "code": "ISCC-NBS 193",
+   "munsell": "9.5B 1.0/0.7"
+  },
+  {
+   "hex": "#4100b8",
+   "name": "Vivid Purplish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 194",
+   "munsell": "8.0PB 2.5/22",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#818edc",
+   "name": "Brilliant Purplish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 195",
+   "munsell": "8.0PB 6.0/10.8"
+  },
+  {
+   "hex": "#525bad",
+   "name": "Strong Purplish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 196",
+   "munsell": "8.0PB 4.1/11.4"
+  },
+  {
+   "hex": "#241e5f",
+   "name": "Deep Purplish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 197",
+   "munsell": "8.0PB 1.6/9.1"
+  },
+  {
+   "hex": "#b2c2ee",
+   "name": "Very Light Purplish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 198",
+   "munsell": "7.0PB 7.8/6.1"
+  },
+  {
+   "hex": "#8691c1",
+   "name": "Light Purplish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 199",
+   "munsell": "7.5PB 6.0/6.8"
+  },
+  {
+   "hex": "#4b4f83",
+   "name": "Moderate Purplish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 200",
+   "munsell": "8.0PB 3.5/6.9"
+  },
+  {
+   "hex": "#1b1a3b",
+   "name": "Dark Purplish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 201",
+   "munsell": "7.9PB 1.1/4.7"
+  },
+  {
+   "hex": "#c3cde9",
+   "name": "Very Pale Purplish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 202",
+   "munsell": "7.0PB 8.2/4.1"
+  },
+  {
+   "hex": "#8b93ae",
+   "name": "Pale Purplish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 203",
+   "munsell": "7.0PB 6.0/4.1"
+  },
+  {
+   "hex": "#474d6c",
+   "name": "Grayish Purplish Blue (ISCC-NBS)",
+   "code": "ISCC-NBS 204",
+   "munsell": "7.2PB 3.3/4.0"
+  },
+  {
+   "hex": "#6500ac",
+   "name": "Vivid Violet (ISCC-NBS)",
+   "code": "ISCC-NBS 205",
+   "munsell": "1.0P 2.7/21",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#9884d6",
+   "name": "Brilliant Violet (ISCC-NBS)",
+   "code": "ISCC-NBS 206",
+   "munsell": "1.0P 5.9/11.1"
+  },
+  {
+   "hex": "#614296",
+   "name": "Strong Violet (ISCC-NBS)",
+   "code": "ISCC-NBS 207",
+   "munsell": "1.0P 3.5/11.1"
+  },
+  {
+   "hex": "#350c59",
+   "name": "Deep Violet (ISCC-NBS)",
+   "code": "ISCC-NBS 208",
+   "munsell": "1.0P 1.4/10.3"
+  },
+  {
+   "hex": "#c8bef5",
+   "name": "Very Light Violet (ISCC-NBS)",
+   "code": "ISCC-NBS 209",
+   "munsell": "1.0P 7.9/7"
+  },
+  {
+   "hex": "#978cc0",
+   "name": "Light Violet (ISCC-NBS)",
+   "code": "ISCC-NBS 210",
+   "munsell": "1.0P 6.0/7.2"
+  },
+  {
+   "hex": "#5c4a81",
+   "name": "Moderate Violet (ISCC-NBS)",
+   "code": "ISCC-NBS 211",
+   "munsell": "1.0P 3.5/7.2"
+  },
+  {
+   "hex": "#2a1b3f",
+   "name": "Dark Violet (ISCC-NBS)",
+   "code": "ISCC-NBS 212",
+   "munsell": "1.0P 1.3/5.0"
+  },
+  {
+   "hex": "#cecae7",
+   "name": "Very Pale Violet (ISCC-NBS)",
+   "code": "ISCC-NBS 213",
+   "munsell": "1.0P 8.2/4.1"
+  },
+  {
+   "hex": "#9590ac",
+   "name": "Pale Violet (ISCC-NBS)",
+   "code": "ISCC-NBS 214",
+   "munsell": "1.0P 6.0/4.1"
+  },
+  {
+   "hex": "#53496a",
+   "name": "Grayish Violet (ISCC-NBS)",
+   "code": "ISCC-NBS 215",
+   "munsell": "1.0P 3.3/4.1"
+  },
+  {
+   "hex": "#9500ad",
+   "name": "Vivid Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 216",
+   "munsell": "6.0P 3.5/20",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#ca90dd",
+   "name": "Brilliant Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 217",
+   "munsell": "6.0P 6.7/11.1"
+  },
+  {
+   "hex": "#9155a1",
+   "name": "Strong Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 218",
+   "munsell": "6.0P 4.5/11.1"
+  },
+  {
+   "hex": "#652873",
+   "name": "Deep Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 219",
+   "munsell": "6.0P 2.8/10.2"
+  },
+  {
+   "hex": "#3f004a",
+   "name": "Very Deep Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 220",
+   "munsell": "6.0P 1.2/10.2",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#dfbbed",
+   "name": "Very Light Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 221",
+   "munsell": "6.0P 8.0/7.2"
+  },
+  {
+   "hex": "#b894c3",
+   "name": "Light Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 222",
+   "munsell": "6.0P 6.5/7.2"
+  },
+  {
+   "hex": "#855f90",
+   "name": "Moderate Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 223",
+   "munsell": "6.0P 4.5/7.2"
+  },
+  {
+   "hex": "#52365a",
+   "name": "Dark Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 224",
+   "munsell": "6.0P 2.7/5.1"
+  },
+  {
+   "hex": "#2e1335",
+   "name": "Very Dark Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 225",
+   "munsell": "6.0P 1.1/4.9"
+  },
+  {
+   "hex": "#dacee3",
+   "name": "Very Pale Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 226",
+   "munsell": "5.4P 8.4/3.3"
+  },
+  {
+   "hex": "#a999aa",
+   "name": "Pale Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 227",
+   "munsell": "6.8P 6.4/3.0"
+  },
+  {
+   "hex": "#79677a",
+   "name": "Grayish Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 228",
+   "munsell": "7.8P 4.5/2.9"
+  },
+  {
+   "hex": "#4f3e4c",
+   "name": "Dark Grayish Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 229",
+   "munsell": "10.0P 2.8/2.0"
+  },
+  {
+   "hex": "#231923",
+   "name": "Blackish Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 230",
+   "munsell": "10.0P 1.0/1.4"
+  },
+  {
+   "hex": "#e9e4e8",
+   "name": "Purplish White (ISCC-NBS)",
+   "code": "ISCC-NBS 231",
+   "munsell": "9.0P 9.1/1.0"
+  },
+  {
+   "hex": "#beb9bd",
+   "name": "Light Purplish Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 232",
+   "munsell": "9.0P 7.5/1.0"
+  },
+  {
+   "hex": "#8b8489",
+   "name": "Purplish Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 233",
+   "munsell": "10.0P 5.5/1.0"
+  },
+  {
+   "hex": "#5a5158",
+   "name": "Dark Purplish Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 234",
+   "munsell": "10.0P 3.5/1.0"
+  },
+  {
+   "hex": "#201b20",
+   "name": "Purplish Black (ISCC-NBS)",
+   "code": "ISCC-NBS 235",
+   "munsell": "10.0P 1.0/0.7"
+  },
+  {
+   "hex": "#b8009a",
+   "name": "Vivid Reddish Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 236",
+   "munsell": "1.0RP 4/19",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#a54b8e",
+   "name": "Strong Reddish Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 237",
+   "munsell": "1.0RP 4.5/11.1"
+  },
+  {
+   "hex": "#741d65",
+   "name": "Deep Reddish Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 238",
+   "munsell": "1.0RP 2.8/10.3"
+  },
+  {
+   "hex": "#490045",
+   "name": "Very Deep Reddish Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 239",
+   "munsell": "1.0RP 1.3/10.3",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#ba82a7",
+   "name": "Light Reddish Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 240",
+   "munsell": "1.0RP 6.0/7.2"
+  },
+  {
+   "hex": "#935a83",
+   "name": "Moderate Reddish Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 241",
+   "munsell": "1.0RP 4.5/7.2"
+  },
+  {
+   "hex": "#5b3352",
+   "name": "Dark Reddish Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 242",
+   "munsell": "1.0RP 2.7/5.1"
+  },
+  {
+   "hex": "#331031",
+   "name": "Very Dark Reddish Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 243",
+   "munsell": "1.0RP 1.1/5.0"
+  },
+  {
+   "hex": "#a98b9e",
+   "name": "Pale Reddish Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 244",
+   "munsell": "1.0RP 6.0/4.1"
+  },
+  {
+   "hex": "#846379",
+   "name": "Grayish Reddish Purple (ISCC-NBS)",
+   "code": "ISCC-NBS 245",
+   "munsell": "1.0RP 4.5/4.1"
+  },
+  {
+   "hex": "#ffa7d2",
+   "name": "Brilliant Purplish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 246",
+   "munsell": "4.0RP 7.9/11",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#ff7cc1",
+   "name": "Strong Purplish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 247",
+   "munsell": "4.0RP 7/14.5",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#dc6ea3",
+   "name": "Deep Purplish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 248",
+   "munsell": "4.0RP 6.0/12.0"
+  },
+  {
+   "hex": "#ffbcd7",
+   "name": "Light Purplish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 249",
+   "munsell": "4.0RP 8.3/7.1",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#dc9ab5",
+   "name": "Moderate Purplish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 250",
+   "munsell": "4.0RP 7.0/7.1"
+  },
+  {
+   "hex": "#c57f95",
+   "name": "Dark Purplish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 251",
+   "munsell": "6.0RP 6.0/7.2"
+  },
+  {
+   "hex": "#eccdd8",
+   "name": "Pale Purplish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 252",
+   "munsell": "4.0RP 8.5/3.5"
+  },
+  {
+   "hex": "#c3a6b1",
+   "name": "Grayish Purplish Pink (ISCC-NBS)",
+   "code": "ISCC-NBS 253",
+   "munsell": "4.0RP 7.0/3.5"
+  },
+  {
+   "hex": "#c20069",
+   "name": "Vivid Purplish Red (ISCC-NBS)",
+   "code": "ISCC-NBS 254",
+   "munsell": "7.0RP 4/17",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#ba3e70",
+   "name": "Strong Purplish Red (ISCC-NBS)",
+   "code": "ISCC-NBS 255",
+   "munsell": "7.0RP 4.5/11.9"
+  },
+  {
+   "hex": "#84044e",
+   "name": "Deep Purplish Red (ISCC-NBS)",
+   "code": "ISCC-NBS 256",
+   "munsell": "7.0RP 2.8/11.0"
+  },
+  {
+   "hex": "#4d0035",
+   "name": "Very Deep Purplish Red (ISCC-NBS)",
+   "code": "ISCC-NBS 257",
+   "munsell": "7.0RP 1.3/9.0",
+   "gamut_mapped": true
+  },
+  {
+   "hex": "#aa4e6e",
+   "name": "Moderate Purplish Red (ISCC-NBS)",
+   "code": "ISCC-NBS 258",
+   "munsell": "7.0RP 4.5/9.0"
+  },
+  {
+   "hex": "#692b46",
+   "name": "Dark Purplish Red (ISCC-NBS)",
+   "code": "ISCC-NBS 259",
+   "munsell": "7.0RP 2.7/6.3"
+  },
+  {
+   "hex": "#3b102b",
+   "name": "Very Dark Purplish Red (ISCC-NBS)",
+   "code": "ISCC-NBS 260",
+   "munsell": "7.0RP 1.2/4.9"
+  },
+  {
+   "hex": "#b08992",
+   "name": "Light Grayish Purplish Red (ISCC-NBS)",
+   "code": "ISCC-NBS 261",
+   "munsell": "7.0RP 6.0/4.0"
+  },
+  {
+   "hex": "#935d6d",
+   "name": "Grayish Purplish Red (ISCC-NBS)",
+   "code": "ISCC-NBS 262",
+   "munsell": "7.0RP 4.5/5.2"
+  },
+  {
+   "hex": "#eaeae9",
+   "name": "White (ISCC-NBS)",
+   "code": "ISCC-NBS 263",
+   "munsell": "3.0Y 9.25/0.06"
+  },
+  {
+   "hex": "#bbbaba",
+   "name": "Light Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 264",
+   "munsell": "3.0Y 7.5/0.06"
+  },
+  {
+   "hex": "#878686",
+   "name": "Medium Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 265",
+   "munsell": "3.0Y 5.5/0.06"
+  },
+  {
+   "hex": "#545454",
+   "name": "Dark Gray (ISCC-NBS)",
+   "code": "ISCC-NBS 266",
+   "munsell": "N 3.5/"
+  },
+  {
+   "hex": "#212121",
+   "name": "Black (ISCC-NBS)",
+   "code": "ISCC-NBS 267",
+   "munsell": "N 1.25/"
+  }
+ ]
+}

@@ -48,7 +48,8 @@ plate     = vivid  if s_eff >= 0.80
   chroma is tiny and `s` would explode.
 * Each color is on exactly one plate (`plate` in `colors.json`). **White `#ffffff` is drawn on every plate** as
   its center anchor.
-* 2617 colors split into Vivid 1226, Strong 565, Soft 445, Muted & greys 384 (white counted once, on Muted).
+* 3044 colors split into Vivid 1377, Strong 655, Soft 534, Muted & greys 478 (white counted once, on Muted;
+  2026-09 with 2617 colors: 1225, 564, 444, 384).
 * Constants: `PLATES`, `CMAX_FLOOR`, `DARK_L` in `tools/colorpedia.py`.
 
 Rules 1–5 below are then applied **to each plate separately**.

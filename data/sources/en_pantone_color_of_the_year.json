@@ -1,0 +1,189 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Pantone#Color_of_the_Year",
+ "license": "CC BY-SA 4.0 (Wikipedia); Pantone names are trademarks of Pantone LLC; hex values are the sRGB values Pantone publishes for these colors",
+ "retrieved": "2026-12-13",
+ "lang": "en",
+ "note": "Pantone Color of the Year 2000-2027. Names that already denote a different color in colorpedia get the suffix ' (Pantone)'.",
+ "colors": [
+  {
+   "hex": "#9bb7d4",
+   "name": "Cerulean (Pantone)",
+   "code": "Pantone 15-4020",
+   "year": 2000
+  },
+  {
+   "hex": "#c74375",
+   "name": "Fuchsia Rose",
+   "code": "Pantone 17-2031",
+   "year": 2001
+  },
+  {
+   "hex": "#bf1932",
+   "name": "True Red",
+   "code": "Pantone 19-1664",
+   "year": 2002
+  },
+  {
+   "hex": "#7bc4c4",
+   "name": "Aqua Sky",
+   "code": "Pantone 14-4811",
+   "year": 2003
+  },
+  {
+   "hex": "#e2583e",
+   "name": "Tigerlily",
+   "code": "Pantone 17-1456",
+   "year": 2004
+  },
+  {
+   "hex": "#53b0ae",
+   "name": "Blue Turquoise",
+   "code": "Pantone 15-5217",
+   "year": 2005
+  },
+  {
+   "hex": "#decdbe",
+   "name": "Sand Dollar",
+   "code": "Pantone 13-1106",
+   "year": 2006
+  },
+  {
+   "hex": "#9b1b30",
+   "name": "Chili Pepper",
+   "code": "Pantone 19-1557",
+   "year": 2007
+  },
+  {
+   "hex": "#5a5b9f",
+   "name": "Blue Iris",
+   "code": "Pantone 18-3943",
+   "year": 2008
+  },
+  {
+   "hex": "#f0c05a",
+   "name": "Mimosa",
+   "code": "Pantone 14-0848",
+   "year": 2009
+  },
+  {
+   "hex": "#45b5aa",
+   "name": "Turquoise (Pantone)",
+   "code": "Pantone 15-5519",
+   "year": 2010
+  },
+  {
+   "hex": "#d94f70",
+   "name": "Honeysuckle",
+   "code": "Pantone 18-2120",
+   "year": 2011
+  },
+  {
+   "hex": "#dd4124",
+   "name": "Tangerine Tango",
+   "code": "Pantone 17-1463",
+   "year": 2012
+  },
+  {
+   "hex": "#009473",
+   "name": "Emerald (Pantone)",
+   "code": "Pantone 17-5641",
+   "year": 2013
+  },
+  {
+   "hex": "#b163a3",
+   "name": "Radiant Orchid",
+   "code": "Pantone 18-3224",
+   "year": 2014
+  },
+  {
+   "hex": "#955251",
+   "name": "Marsala",
+   "code": "Pantone 18-1438",
+   "year": 2015
+  },
+  {
+   "hex": "#f7cac9",
+   "name": "Rose Quartz (Pantone)",
+   "code": "Pantone 13-1520",
+   "year": 2016
+  },
+  {
+   "hex": "#92a8d1",
+   "name": "Serenity",
+   "code": "Pantone 15-3919",
+   "year": 2016
+  },
+  {
+   "hex": "#88b04b",
+   "name": "Greenery",
+   "code": "Pantone 15-0343",
+   "year": 2017
+  },
+  {
+   "hex": "#5f4b8b",
+   "name": "Ultra Violet",
+   "code": "Pantone 18-3838",
+   "year": 2018
+  },
+  {
+   "hex": "#ff6f61",
+   "name": "Living Coral",
+   "code": "Pantone 16-1546",
+   "year": 2019
+  },
+  {
+   "hex": "#0f4c81",
+   "name": "Classic Blue",
+   "code": "Pantone 19-4052",
+   "year": 2020
+  },
+  {
+   "hex": "#939597",
+   "name": "Ultimate Gray",
+   "code": "Pantone 17-5104",
+   "year": 2021
+  },
+  {
+   "hex": "#f5df4d",
+   "name": "Illuminating",
+   "code": "Pantone 13-0647",
+   "year": 2021
+  },
+  {
+   "hex": "#6667ab",
+   "name": "Very Peri",
+   "code": "Pantone 17-3938",
+   "year": 2022
+  },
+  {
+   "hex": "#bb2649",
+   "name": "Viva Magenta",
+   "code": "Pantone 18-1750",
+   "year": 2023
+  },
+  {
+   "hex": "#ffbe98",
+   "name": "Peach Fuzz",
+   "code": "Pantone 13-1023",
+   "year": 2024
+  },
+  {
+   "hex": "#a47864",
+   "name": "Mocha Mousse",
+   "code": "Pantone 17-1230",
+   "year": 2025
+  },
+  {
+   "hex": "#f0efea",
+   "name": "Cloud Dancer",
+   "code": "Pantone 11-4201",
+   "year": 2026
+  },
+  {
+   "hex": "#87ced2",
+   "name": "Aqua Splash",
+   "code": "Pantone 14-4812",
+   "year": 2027
+  }
+ ]
+}

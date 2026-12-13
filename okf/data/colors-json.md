@@ -10,7 +10,7 @@ status: stable
 # Shape
 ```json
 {
-  "meta":   { "count_raw": 3386, "count_unique": 2617 },
+  "meta":   { "count_raw": 3843, "count_unique": 3044 },
   "colors": [
     { "hex": "#fcc9b9", "family": "Pinks",
       "names_en": [], "names_de": [], "names_ja": ["桜色"], "names_ja_romaji": ["Sakura-iro"],
@@ -33,7 +33,7 @@ The file is written compactly (no whitespace) by the tool.
 | `names_ja_romaji` | string[] | only with `names_ja` | Romanization, **same length and order as `names_ja`** (`"Sakura-iro"`). Searchable; shown as `桜色 · Sakura-iro`. |
 | `names_brand` | string[] | yes (may be empty) | Brand or standard names (`"Google Blue"`, `"EN 12368"`). Shown unchanged. |
 | `plate` | string | yes | Saturation plate: `vivid`, `strong`, `soft` or `muted`. Computed by `build` from the rule in [/map/layout-rules.md](/map/layout-rules.md); never set it by hand, `check` fails if it differs. |
-| `codes` | string[] | no | Catalogue codes, currently RAL (`"RAL 7016"`). Searchable, not shown as chips. |
+| `codes` | string[] | no | Catalogue codes: RAL (`"RAL 7016"`), ISCC-NBS block (`"ISCC-NBS 11"`), Pantone (`"Pantone 19-4052"`). Searchable, not shown as chips. |
 
 Every color must have at least one name in `names_en`, `names_de`, `names_ja` or `names_brand`.
 
@@ -44,7 +44,7 @@ default selection (the first color, white). The map does not depend on it.
 # meta
 * `count_unique` = number of colors.
 * `count_raw` = total number of names over `names_en`, `names_de`, `names_ja`, `names_brand`.
-Shown in the header as "(2617 unique / 3386 named)". The tool recomputes both; `check` fails if they are out of date.
+Shown in the header as "(3044 unique / 3843 named)". The tool recomputes both; `check` fails if they are out of date.
 
 # Runtime adjustments (in index.html, not in the file)
 At startup the app removes the German names `Grün`, `Rot` and `Blau` from every color except `#00ff00`,

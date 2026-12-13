@@ -1,7 +1,7 @@
 {
  "source": "https://en.wikipedia.org/wiki/List_of_colors:_A–F, G–M, N–Z",
  "license": "CC BY-SA 4.0 (Wikipedia)",
- "retrieved": "2026-09-29",
+ "retrieved": "2026-12-13",
  "lang": "en",
  "colors": [
   {
@@ -3655,6 +3655,14 @@
   {
    "hex": "#ffe4b5",
    "name": "Moccasin"
+  },
+  {
+   "hex": "#74acdf",
+   "name": "Argentinian Blue"
+  },
+  {
+   "hex": "#ffe135",
+   "name": "Banana yellow"
   }
  ]
 }

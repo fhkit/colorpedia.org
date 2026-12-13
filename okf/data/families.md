@@ -29,5 +29,6 @@ The original families were hand- or tool-assigned and had clear errors: pure yel
 of the 971 original labels. Borderline cases (olive greys, dusty mauves) can go either way; if you change a
 threshold, rebuild and check the family counts in the sidebar.
 
-Counts after the 2026-09 imports (2617 colors): Blues 465, Greens 413, Pinks 352, Reds 330, Oranges 285,
-Yellows 229, Neutrals 206, Browns 200, Purples 137.
+Counts after the 2026-12 import (3044 colors): Blues 551, Greens 463, Pinks 412, Reds 372, Oranges 322,
+Yellows 265, Neutrals 256, Browns 242, Purples 161. (2026-09, 2617 colors: Blues 465, Greens 413, Pinks 352,
+Reds 330, Oranges 285, Yellows 229, Neutrals 206, Browns 200, Purples 137.)

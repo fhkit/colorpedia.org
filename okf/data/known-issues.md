@@ -38,5 +38,15 @@ status: stable
   only a few RGB steps. They are separate entries (the key is the exact hex) and sit next to each other on the map.
 * **Generated romaji** (see [/data/sources.md](/data/sources.md)) can be wrong where a kanji compound has an unusual
   reading or where おう spans a word boundary; loanwords are not split into words (Orientaruburū).
-* **Cell size on phones**: the largest plate (Vivid, 1226 colors) is about 43 columns wide, so on a phone a cell is
-  about 9 px wide; the other plates have bigger cells. (Before the plates, one 2617-color wheel gave about 7 px.)
+* **Cell size on phones**: the largest plate (Vivid, 1377 colors) is about 45 columns wide, so on a phone a cell is
+  about 8–9 px wide; the other plates have bigger cells. (Before the plates, one 2617-color wheel gave about 7 px.)
+* **JIS Z 8102 hex values** (from ja.wikipedia) are kept as published, but for chromatic colors they are not
+  what a standard conversion of their Munsell notation gives: with the ISCC-NBS pipeline of
+  [/data/sources.md](/data/sources.md) (Illuminant C → D65 adaptation) the median CIEDE2000 difference is 2.9,
+  with a systematic shift (a\* about +2.7, b\* about −2.5) that looks like a conversion without chromatic
+  adaptation. The neutrals agree exactly. Re-converting would move most of the 267 JIS colors on the map.
+* **ISCC-NBS colors outside sRGB**: 62 of the 267 centroids cannot be shown on a screen; their hex is a
+  gamut-mapped approximation (`gamut_mapped` in the source file).
+* **CSS/X11 names next to Wikipedia names**: where a CSS name means a different color on Wikipedia, colorpedia
+  keeps Wikipedia's color under the plain name and puts the CSS color under `<Name> (web)` (Sienna, Salmon,
+  Turquoise, Moccasin, …).

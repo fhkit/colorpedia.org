@@ -1,0 +1,51 @@
+{
+ "source": "https://de.wikipedia.org/wiki/RAL-Farbe",
+ "license": "CC BY-SA 4.0 (Wikipedia); RAL names are trademarks of RAL gGmbH; hex values are sRGB approximations",
+ "retrieved": "2026-12-13",
+ "lang": "de",
+ "note": "RAL colors listed outside the RAL Classic tables: the camouflage colors of the Bundeswehr (RAL F9) and the special designation RAL 9020.",
+ "colors": [
+  {
+   "hex": "#fdfdfd",
+   "name": "Seidenmatt–Weiß",
+   "code": "RAL 9020",
+   "section": "Gesonderte Bezeichnungen"
+  },
+  {
+   "hex": "#485746",
+   "name": "Bronzegrün",
+   "code": "RAL 6031",
+   "section": "Tarnfarben der Bundeswehr (RAL F9)"
+  },
+  {
+   "hex": "#504938",
+   "name": "Lederbraun",
+   "code": "RAL 8027",
+   "section": "Tarnfarben der Bundeswehr (RAL F9)"
+  },
+  {
+   "hex": "#01050e",
+   "name": "Teerschwarz",
+   "code": "RAL 9021",
+   "section": "Tarnfarben der Bundeswehr (RAL F9)"
+  },
+  {
+   "hex": "#bbac81",
+   "name": "Lehmbeige",
+   "code": "RAL 1040",
+   "section": "Tarnfarben der Bundeswehr (RAL F9)"
+  },
+  {
+   "hex": "#827e58",
+   "name": "Helloliv",
+   "code": "RAL 6040",
+   "section": "Tarnfarben der Bundeswehr (RAL F9)"
+  },
+  {
+   "hex": "#82887a",
+   "name": "Tarngrau",
+   "code": "RAL 7050",
+   "section": "Tarnfarben der Bundeswehr (RAL F9)"
+  }
+ ]
+}
